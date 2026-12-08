@@ -444,35 +444,6 @@ function makeStudioFloorMap() {
   return finalizeTex(col.canvas, { repeatX: 16, repeatY: 16, srgb: true });
 }
 
-/** Soft radial-feathered limestone dust puff texture (zero hard polygon edges!). */
-function makeDustPuffMap() {
-  const S = 256;
-  const rng = mulberry32(858);
-  const c = makeCanvas(S, S);
-  const cx = S * 0.5;
-  const cy = S * 0.5;
-
-  // Multi-lobe organic cloud silhouette inside soft radial falloff
-  for (let i = 0; i < 9; i++) {
-    const ox = cx + (rng() - 0.5) * 44;
-    const oy = cy + (rng() - 0.5) * 44;
-    const rad = 52 + rng() * 44;
-    const g = c.ctx.createRadialGradient(ox, oy, rad * 0.08, ox, oy, rad);
-    g.addColorStop(0.0, "rgba(224, 216, 202, 0.30)");
-    g.addColorStop(0.55, "rgba(218, 208, 192, 0.16)");
-    g.addColorStop(1.0, "rgba(214, 204, 188, 0.0)");
-    c.ctx.fillStyle = g;
-    c.ctx.beginPath();
-    c.ctx.arc(ox, oy, rad, 0, Math.PI * 2);
-    c.ctx.fill();
-  }
-
-  const tex = new THREE.CanvasTexture(c.canvas);
-  tex.colorSpace = THREE.SRGBColorSpace;
-  tex.needsUpdate = true;
-  return tex;
-}
-
 export function createTextures() {
   return {
     concrete: makeConcreteMaps(),
@@ -483,6 +454,5 @@ export function createTextures() {
     roof: makeRoofMaps(),
     woodFloor: makeWoodFloorMap(),
     studioFloor: makeStudioFloorMap(),
-    dustPuff: makeDustPuffMap(),
   };
 }

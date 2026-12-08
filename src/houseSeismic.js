@@ -61,50 +61,55 @@ export function createSeismicHouse(mats) {
   ];
 
   // =========================================================================
-  // LAYER 1: Gravel Sub-Base & Footplates / Stone Footings (below y=0)
+  // LAYER 1: Gravel Sub-Base & Footplates / Stone Footings (clearly visible atop trench in S3!)
   // =========================================================================
   const gravelGroup = new THREE.Group();
   root.add(gravelGroup);
 
+  // Compacted sand & gravel bedding pad resting visibly inside excavation zone
   const gravelPad = new THREE.Mesh(
-    new RoundedBoxGeometry(W + 0.26, 0.10, D + 0.26, 2, 0.015),
+    new RoundedBoxGeometry(W + 0.34, 0.065, D + 0.34, 2, 0.012),
     mats.gravel
   );
-  gravelPad.position.y = -0.39;
+  gravelPad.position.y = 0.028;
   gravelPad.receiveShadow = true;
   gravelGroup.add(gravelPad);
 
   const footingGroup = new THREE.Group();
   root.add(footingGroup);
 
-  // Continuous trapezoidal perimeter stone trench foundation + 6 reinforced concrete footplates
-  const footPlateGeo = new RoundedBoxGeometry(0.46, 0.14, 0.46, 2, 0.015);
-  const pedestalGeo = new RoundedBoxGeometry(0.24, 0.26, 0.24, 2, 0.012);
+  // 6 Reinforced concrete footplates (pondasi tapak) & perimeter stone foundation strips
+  const footPlateGeo = new RoundedBoxGeometry(0.48, 0.11, 0.48, 2, 0.015);
+  const pedestalGeo = new RoundedBoxGeometry(0.26, 0.14, 0.26, 2, 0.012);
   for (const [cx, cz] of colPositions) {
     const pad = new THREE.Mesh(footPlateGeo, mats.stoneFooting);
-    pad.position.set(cx, -0.28, cz);
+    pad.position.set(cx, 0.055, cz);
     pad.castShadow = true;
     pad.receiveShadow = true;
     footingGroup.add(pad);
 
     const ped = new THREE.Mesh(pedestalGeo, mats.concreteDark);
-    ped.position.set(cx, -0.10, cz);
+    ped.position.set(cx, 0.125, cz);
     ped.castShadow = true;
     ped.receiveShadow = true;
     footingGroup.add(ped);
   }
 
-  // Stone perimeter foundation strips linking pads beneath sloof
-  const stoneRunX = new THREE.Mesh(new RoundedBoxGeometry(W + 0.08, 0.24, 0.30, 2, 0.02), mats.stoneFooting);
+  // Stone perimeter foundation strips linking pads directly beneath sloof
+  const stoneRunX = new THREE.Mesh(new RoundedBoxGeometry(W + 0.08, 0.10, 0.30, 2, 0.016), mats.stoneFooting);
   for (const sz of [-hz, hz]) {
     const s = stoneRunX.clone();
-    s.position.set(0, -0.14, sz);
+    s.position.set(0, 0.052, sz);
+    s.castShadow = true;
+    s.receiveShadow = true;
     footingGroup.add(s);
   }
-  const stoneRunZ = new THREE.Mesh(new RoundedBoxGeometry(0.30, 0.24, D - 0.24, 2, 0.02), mats.stoneFooting);
+  const stoneRunZ = new THREE.Mesh(new RoundedBoxGeometry(0.30, 0.10, D - 0.24, 2, 0.016), mats.stoneFooting);
   for (const sx of [-hx, hx]) {
     const s = stoneRunZ.clone();
-    s.position.set(sx, -0.14, 0);
+    s.position.set(sx, 0.052, 0);
+    s.castShadow = true;
+    s.receiveShadow = true;
     footingGroup.add(s);
   }
 
@@ -195,7 +200,8 @@ export function createSeismicHouse(mats) {
 
   const colAssemblies = [];
   const stirrupGeo = createStirrup135Geometry(0.122, 0.0072);
-  const vBarGeo = new THREE.CylinderGeometry(0.0105, 0.0105, CH + RBH + 0.12, 10);
+  // Terminate cleanly inside Ring Balk top (zero stray stubs poking above roof beam!)
+  const vBarGeo = new THREE.CylinderGeometry(0.0105, 0.0105, CH + RBH - 0.04, 10);
 
   // Stirrup heights along column: DENSE at bottom plastic hinge (0.06..0.46),
   // WIDER at mid-height (0.64..1.48), DENSE at top plastic hinge (1.66..2.06)!
@@ -224,7 +230,7 @@ export function createSeismicHouse(mats) {
     colPivot.add(rebarCage);
     for (const [ox, oz] of rebarOffsets) {
       const bar = new THREE.Mesh(vBarGeo, mats.rebarTension);
-      bar.position.set(ox, (CH + RBH) * 0.5, oz);
+      bar.position.set(ox, (CH + RBH - 0.04) * 0.5, oz);
       bar.castShadow = true;
       rebarCage.add(bar);
     }
@@ -482,7 +488,7 @@ export function createSeismicHouse(mats) {
   // Galvanized Steel Wall Anchor Pins (Angkur besi every 6 brick courses sticking from columns into masonry!)
   const anchorGroup = new THREE.Group();
   wallsGroup.add(anchorGroup);
-  const anchorGeo = new THREE.CylinderGeometry(0.011, 0.011, 0.44, 10);
+  const anchorGeo = new THREE.CylinderGeometry(0.015, 0.015, 0.52, 10);
   anchorGeo.rotateZ(Math.PI / 2);
   const anchorYs = [5 * courseH, 11 * courseH, 16 * courseH];
   const anchorMeshes = [];
@@ -889,13 +895,27 @@ export function createSeismicHouse(mats) {
     waterSurface.rotation.x = -Math.PI / 2 + waterTilt * 0.35;
     waterSurface.rotation.y = waterTilt;
 
-    // 7. Physical In-Material Force Field Tinting (compression vermilion, tension cobalt, dense safe teal)
-    mats.concreteStrain.color.copy(baseConcreteCol).lerp(compressCol, clamp(compressAmt, 0, 0.72));
-    mats.rebarTension.color.copy(baseRebarCol).lerp(tensionCol, clamp(tensionAmt, 0, 0.82));
-    if (denseHighlight > 0.02) {
-      mats.stirrupHero.color.copy(baseRebarCol).lerp(safeCol, clamp(denseHighlight, 0, 0.88));
+    // 7. Physical In-Material Force Field Tinting (clear readability on mobile without neon bloom!)
+    const comp = clamp(compressAmt, 0, 1);
+    const tens = clamp(tensionAmt, 0, 1);
+    const dh = clamp(denseHighlight, 0, 1);
+
+    mats.concreteStrain.color.copy(baseConcreteCol).lerp(compressCol, comp * 0.85);
+    mats.concreteStrain.emissive.copy(compressCol);
+    mats.concreteStrain.emissiveIntensity = comp * 0.34;
+
+    mats.rebarTension.color.copy(baseRebarCol).lerp(tensionCol, tens * 0.92);
+    mats.rebarTension.emissive.copy(tensionCol);
+    mats.rebarTension.emissiveIntensity = tens * 0.52;
+
+    if (dh > 0.02) {
+      mats.stirrupHero.color.copy(baseRebarCol).lerp(safeCol, dh * 0.92);
+      mats.stirrupHero.emissive.copy(safeCol);
+      mats.stirrupHero.emissiveIntensity = dh * 0.42;
     } else {
-      mats.stirrupHero.color.copy(baseRebarCol).lerp(tensionCol, clamp(tensionAmt * 0.45, 0, 0.45));
+      mats.stirrupHero.color.copy(baseRebarCol).lerp(tensionCol, tens * 0.45);
+      mats.stirrupHero.emissive.copy(tensionCol);
+      mats.stirrupHero.emissiveIntensity = tens * 0.22;
     }
   }
 

@@ -235,8 +235,8 @@ export function createRebarJointHero(mats) {
     // Concrete core visibly swells slightly outward when 90° hook fails to confine it
     const bulge = 1.0 + pry * 0.14 * (1 - hm);
     coreMesh.scale.set(bulge, 1, bulge);
-    coreMat.color.copy(baseConcCol).lerp(failRed, pry * 0.58 * (1 - hm));
-    coreMat.opacity = lerp(0.38, 0.24, hm);
+    coreMat.color.copy(baseConcCol).lerp(failRed, pry * 0.62 * (1 - hm));
+    coreMat.opacity = lerp(0.32, 0.16, hm);
 
     // Stirrup hook angles in Three.js Y-up (right-handed, rotation.y rotates +X -> -Z):
     //   rotation.y = PI       -> points along (-X,  0) = 90° along front face
@@ -259,12 +259,17 @@ export function createRebarJointHero(mats) {
       s.sg.scale.set(radExpand, 1, radExpand);
     }
 
-    // Color feedback: vermilion warning when 90° pries open -> sage-teal lock when 135° engages
+    // Color feedback: vermilion warning when 90° pries open -> vivid sage-teal lock when 135° engages
     if (hm < 0.5) {
-      hookMat.color.copy(baseRebarCol).lerp(failRed, clamp(pry * 1.15, 0.15, 0.88));
+      const fAmt = clamp(pry * 1.15, 0.18, 0.92);
+      hookMat.color.copy(baseRebarCol).lerp(failRed, fAmt);
+      hookMat.emissive.copy(failRed);
+      hookMat.emissiveIntensity = fAmt * 0.36;
     } else {
       const lockStrength = clamp((hm - 0.5) * 2, 0, 1);
-      hookMat.color.copy(baseRebarCol).lerp(safeTeal, lockStrength * 0.85);
+      hookMat.color.copy(baseRebarCol).lerp(safeTeal, lockStrength * 0.92);
+      hookMat.emissive.copy(safeTeal);
+      hookMat.emissiveIntensity = lockStrength * 0.42;
     }
 
     // Ring Balk descends cleanly onto top of column

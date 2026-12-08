@@ -231,14 +231,6 @@ export function createMaterials(tex) {
     clearcoat: 1.0,
   });
 
-  const dust = new THREE.SpriteMaterial({
-    map: tex.dustPuff,
-    color: 0xE6DDD0,
-    transparent: true,
-    opacity: 0.72,
-    depthWrite: false,
-  });
-
   const crackDark = new THREE.MeshBasicMaterial({
     color: 0x261B16,
     side: THREE.DoubleSide,
@@ -302,7 +294,6 @@ export function createMaterials(tex) {
     leadCore,
     ceramic,
     water,
-    dust,
     crackDark,
     stressRed,
     stressTeal,

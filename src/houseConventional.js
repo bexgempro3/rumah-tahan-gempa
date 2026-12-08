@@ -307,30 +307,32 @@ export function createConventionalHouse(mats) {
   debrisMesh.instanceColor.needsUpdate = true;
   root.add(debrisMesh);
 
-  // 7. Expanding Soft-Feathered Limestone Dust Puffs (24 camera-facing radial sprites — zero polygon balls!)
-  const DUST_COUNT = 24;
-  const dustGroup = new THREE.Group();
-  root.add(dustGroup);
-  const dustSprites = Array.from({ length: DUST_COUNT }, (_, i) => {
-    const a = (i / DUST_COUNT) * Math.PI * 2 + rng() * 0.5;
-    const rad = 0.55 + rng() * 1.15;
-    const spMat = mats.dust.clone();
-    const sp = new THREE.Sprite(spMat);
-    sp.visible = false;
-    dustGroup.add(sp);
+  // 7. Fine Limestone Mortar & Plaster Crumble Chips (110 InstancedMesh 3D grains — 100% GTAOPass-safe!)
+  const CRUMB_COUNT = 110;
+  const crumbGeo = new THREE.DodecahedronGeometry(0.036, 0);
+  const crumbMat = new THREE.MeshStandardMaterial({ color: 0xDDD6C8, roughness: 0.96, metalness: 0.0 });
+  const crumbMesh = new THREE.InstancedMesh(crumbGeo, crumbMat, CRUMB_COUNT);
+  crumbMesh.castShadow = false;
+  crumbMesh.receiveShadow = true;
+  crumbMesh.frustumCulled = false;
+
+  const crumbSeeds = Array.from({ length: CRUMB_COUNT }, (_, i) => {
+    const a = (i / CRUMB_COUNT) * Math.PI * 2 + rng() * 0.4;
+    const rad = 0.35 + rng() * 1.15;
     return {
-      sp,
-      mat: spMat,
       x0: Math.cos(a) * rad,
-      y0: 0.25 + rng() * 1.85,
-      z0: Math.sin(a) * rad + 0.35,
-      vx: Math.cos(a) * (0.45 + rng() * 0.50),
-      vy: 0.28 + rng() * 0.48,
-      vz: Math.sin(a) * (0.45 + rng() * 0.50),
-      delay: rng() * 0.45,
-      maxScale: 0.85 + rng() * 1.15,
+      y0: 0.45 + rng() * 1.95,
+      z0: Math.sin(a) * rad + 0.30,
+      vx: Math.cos(a) * (0.65 + rng() * 1.25),
+      vy: 0.35 + rng() * 1.15,
+      vz: Math.sin(a) * (0.65 + rng() * 1.25),
+      rx: (rng() - 0.5) * 12,
+      ry: (rng() - 0.5) * 12,
+      delay: rng() * 0.42,
+      scale: 0.55 + rng() * 1.15,
     };
   });
+  root.add(crumbMesh);
 
   const dummy = new THREE.Object3D();
 
@@ -448,29 +450,30 @@ export function createConventionalHouse(mats) {
       debrisMesh.instanceMatrix.needsUpdate = true;
     }
 
-    // Expanding soft-feathered limestone dust puffs (strictly during collapse/debris release!)
-    const showDust = col > 0.06 && debrisTime > 0.02;
-    dustGroup.visible = showDust;
-    if (showDust) {
-      for (let i = 0; i < DUST_COUNT; i++) {
-        const p = dustSprites[i];
+    // Fine limestone mortar & plaster crumb shower (pure 3D Mesh -> 100% immune to GTAOPass artifacts!)
+    const showCrumbs = col > 0.04 && debrisTime > 0.01;
+    crumbMesh.visible = showCrumbs;
+    if (showCrumbs) {
+      const g = 6.2;
+      for (let i = 0; i < CRUMB_COUNT; i++) {
+        const p = crumbSeeds[i];
         const lt = Math.max(0, debrisTime - p.delay);
-        if (lt <= 0.001 || lt > 3.2) {
-          p.sp.visible = false;
+        if (lt <= 0.001) {
+          dummy.scale.setScalar(0.0001);
+          dummy.position.set(0, -10, 0);
         } else {
-          p.sp.visible = true;
-          const grow = smoothstep(0, 0.75, lt);
-          const fade = 1 - smoothstep(1.1, 3.1, lt);
-          const sc = p.maxScale * (0.35 + 0.95 * grow);
-          p.sp.position.set(
-            p.x0 + p.vx * lt * 0.72,
-            p.y0 + p.vy * lt * 0.42,
-            p.z0 + p.vz * lt * 0.72
-          );
-          p.sp.scale.set(sc, sc, 1);
-          p.mat.opacity = clamp(fade * 0.58 * clamp(col * 1.5, 0.2, 1.0), 0.0, 0.62);
+          let x = p.x0 + p.vx * lt;
+          let y = p.y0 + p.vy * lt - 0.5 * g * lt * lt;
+          let z = p.z0 + p.vz * lt;
+          if (y < 0.025) y = 0.025;
+          dummy.position.set(x, y, z);
+          dummy.rotation.set(p.rx * lt, p.ry * lt, i);
+          dummy.scale.setScalar(p.scale);
         }
+        dummy.updateMatrix();
+        crumbMesh.setMatrixAt(i, dummy.matrix);
       }
+      crumbMesh.instanceMatrix.needsUpdate = true;
     }
   }
 

@@ -60,21 +60,21 @@ async function boot() {
   const gtaoPass = new GTAOPass(scene, camera, width, height);
   gtaoPass.output = GTAOPass.OUTPUT.Default;
   gtaoPass.updateGtaoMaterial({
-    radius: 0.32,
+    radius: 0.30,
     distanceExponent: 1.6,
     thickness: 0.9,
     scale: 1.15,
-    samples: 8,
+    samples: 6,
     distanceFallOff: 0.85,
   });
   gtaoPass.updatePdMaterial({
     lumaPhi: 10,
     depthPhi: 2,
     normalPhi: 3,
-    radius: 3,
+    radius: 2,
     radiusExponent: 1.5,
     rings: 2,
-    samples: 8,
+    samples: 6,
   });
   composer.addPass(gtaoPass);
   composer.addPass(new OutputPass());

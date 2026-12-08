@@ -458,14 +458,15 @@ export function evaluateTimeline(t) {
       state.showSeis = true;
       const u = invLerp(75.3, 85.2, sec);
       state.seis.wallBuild = smoothstep(75.6, 84.0, sec);
-      state.seis.anchorBuild = smoothstep(78.8, 83.8, sec);
+      state.seis.anchorBuild = smoothstep(78.4, 83.6, sec);
       state.seis.roofBuild = 0;
-      state.seis.cutaway = 0.0; // Show full brick courses stacking cleanly around anchors!
+      // Keep hero corner open during anchor reveal (78.5-85s) so galvanized steel wall anchors are unmistakable!
+      state.seis.cutaway = smoothstep(78.2, 79.4, sec) * 0.85;
 
-      const az = lerp(0.68, 0.45, easeInOutCubic(u));
+      const az = lerp(0.68, 0.52, easeInOutCubic(u));
       state.cam = {
-        pos: [Math.sin(az) * 5.2, lerp(1.55, 2.05, u), Math.cos(az) * 5.2],
-        target: [0.15, 1.25, 0.2],
+        pos: [Math.sin(az) * 4.9, lerp(1.55, 1.95, u), Math.cos(az) * 4.9],
+        target: [0.35, 1.25, 0.30],
         fov: 44,
       };
 
@@ -616,9 +617,9 @@ export function evaluateTimeline(t) {
     const compressStage = smoothstep(129.8, 131.2, sec);
     state.seis.cutaway = 1.0;
     state.seis.driftX = sway;
-    state.seis.tensionAmt = lerp(0.25, 0.88, tensionStage) * (0.45 + 0.55 * Math.abs(Math.sin(slowPhase)));
-    state.seis.compressAmt = lerp(0.15, 0.78, compressStage) * (0.45 + 0.55 * Math.abs(Math.cos(slowPhase)));
-    state.seis.denseHighlight = smoothstep(130.5, 132.0, sec) * 0.85;
+    state.seis.tensionAmt = lerp(0.30, 0.98, tensionStage) * (0.55 + 0.45 * Math.abs(Math.sin(slowPhase)));
+    state.seis.compressAmt = lerp(0.18, 0.92, compressStage) * (0.55 + 0.45 * Math.abs(Math.cos(slowPhase)));
+    state.seis.denseHighlight = smoothstep(130.2, 131.8, sec) * 0.95;
     state.seis.plumbAngle = -sway * 1.2;
     state.seis.waterTilt = sway * 0.30;
 
