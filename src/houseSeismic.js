@@ -442,11 +442,27 @@ export function createSeismicHouse(mats) {
   instBricks.frustumCulled = false;
   const tmpCol = new THREE.Color();
   brickSpecs.forEach((b, i) => {
-    tmpCol.setRGB(0.73 + b.tone, 0.37 + b.tone * 0.55, 0.26 + b.tone * 0.42);
+    // True sRGB->linear terracotta matching brickWall PBR texture cleanly!
+    tmpCol.setHex(PALETTE.terracotta);
+    tmpCol.offsetHSL(b.tone * 0.14, b.tone * 0.35, b.tone * 0.48);
     instBricks.setColorAt(i, tmpCol);
   });
   instBricks.instanceColor.needsUpdate = true;
   wallsGroup.add(instBricks);
+
+  // Thin recessed mortar core behind left solid portion of front brick courses (eliminates light slits!)
+  // Kept open strictly at window cutout using two vertical + two horizontal mortar bands
+  const mortarLeft = new THREE.Mesh(new THREE.BoxGeometry(0.28, CH - 0.05, WT - 0.028), mats.mortar);
+  mortarLeft.position.set(-0.96, CH * 0.5, hz);
+  const mortarRight = new THREE.Mesh(new THREE.BoxGeometry(0.32, CH - 0.05, WT - 0.028), mats.mortar);
+  mortarRight.position.set(0.02, CH * 0.5, hz);
+  const mortarBot = new THREE.Mesh(new THREE.BoxGeometry(0.72, 6 * courseH - 0.02, WT - 0.028), mats.mortar);
+  mortarBot.position.set(-0.48, 3 * courseH, hz);
+  const mortarTop = new THREE.Mesh(new THREE.BoxGeometry(0.72, 4 * courseH - 0.02, WT - 0.028), mats.mortar);
+  mortarTop.position.set(-0.48, 16 * courseH, hz);
+  const mortarGroup = new THREE.Group();
+  mortarGroup.add(mortarLeft, mortarRight, mortarBot, mortarTop);
+  wallsGroup.add(mortarGroup);
 
   // Front window frame & glass neatly seated inside window opening
   const winGroup = new THREE.Group();
@@ -756,13 +772,16 @@ export function createSeismicHouse(mats) {
         }
       }
 
-      // Concrete column cast + hero corner cutaway peel
+      // Concrete column cast + clean hero corner cutaway peel (zero dangling stub when cut >= 0.72!)
       c.concreteGroup.visible = colConcreteBuild > 0.01;
       c.concreteGroup.scale.set(1, clamp(colConcreteBuild, 0.01, 1), 1);
       if (c.peelCover) {
-        c.peelCover.visible = cut < 0.96;
-        c.peelCover.scale.set(1, Math.max(0.001, 1 - cut), 1);
-        c.peelCover.position.y = CH * (0.5 + cut * 0.5);
+        const coverVis = clamp(1 - cut / 0.72, 0, 1);
+        c.peelCover.visible = coverVis > 0.02;
+        if (c.peelCover.visible) {
+          c.peelCover.scale.set(1, coverVis, 1);
+          c.peelCover.position.y = CH * (0.5 + (1 - coverVis) * 0.5);
+        }
       }
     }
 
@@ -816,6 +835,8 @@ export function createSeismicHouse(mats) {
 
     winGroup.visible = wallBuild > 0.72;
     winGroup.scale.setScalar(smoothstep(0.72, 0.90, wallBuild));
+    mortarGroup.visible = wallBuild > 0.12;
+    mortarGroup.scale.set(1, clamp(wallBuild, 0.01, 1), 1);
 
     // Galvanized Wall Anchors (Angkur) slide into brick courses every 6 courses!
     anchorGroup.visible = anchorBuild > 0.01;

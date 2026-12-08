@@ -205,18 +205,18 @@ export function evaluateTimeline(t) {
     state.seis.plumbAngle = wave.dx * 1.1;
     state.seis.waterTilt = wave.dx * 0.35;
 
-    // Subtle push-out from intense cold-open framing to reveal both structures clearly
-    const dist = lerp(5.1, 5.75, easeOutCubic(u));
+    // Generous headroom inside each 720x640 split viewport so neither roof ridge clips!
+    const dist = lerp(5.95, 6.45, easeOutCubic(u));
     const az = lerp(0.54, 0.62, u);
     state.camTop = {
-      pos: [Math.sin(az) * dist, 1.95, Math.cos(az) * dist],
-      target: [0, 1.15, 0],
-      fov: 43,
+      pos: [Math.sin(az) * dist, 2.25, Math.cos(az) * dist],
+      target: [0, 1.32, 0],
+      fov: 45,
     };
     state.camBot = {
-      pos: [Math.sin(az) * dist, 1.95, Math.cos(az) * dist],
-      target: [0, 1.15, 0],
-      fov: 43,
+      pos: [Math.sin(az) * dist, 2.25, Math.cos(az) * dist],
+      target: [0, 1.32, 0],
+      fov: 45,
     };
 
     // Opening title appears crisply over top-center safe zone during first 4.2s
@@ -408,14 +408,15 @@ export function evaluateTimeline(t) {
       ringBalkDrop: rbDrop,
     };
 
-    // Macro hero 3/4 view pointing directly into the front-right hook corner (+X, +Z)!
-    const az = lerp(0.76, 0.86, smoothstep(0.0, 0.75, u));
-    const dist = lerp(2.45, 2.75, smoothstep(0.72, 1.0, u));
-    const camY = lerp(0.32, 0.88, smoothstep(0.72, 1.0, u));
-    const tgtY = lerp(0.02, 0.32, smoothstep(0.72, 1.0, u));
+    // Macro hero 3/4 view angled slightly downward (+26° elevation) so 90° vs 135° inward V-hooks
+    // diving into the translucent concrete core are 100% geometrically unmistakable!
+    const az = lerp(0.76, 0.84, smoothstep(0.0, 0.75, u));
+    const dist = lerp(2.38, 2.75, smoothstep(0.72, 1.0, u));
+    const camY = lerp(0.78, 1.12, smoothstep(0.68, 1.0, u));
+    const tgtY = lerp(0.04, 0.34, smoothstep(0.68, 1.0, u));
     state.cam = {
       pos: [Math.sin(az) * dist, camY, Math.cos(az) * dist],
-      target: [0.08, tgtY, 0.08],
+      target: [0.06, tgtY, 0.06],
       fov: 38,
     };
 
@@ -585,9 +586,9 @@ export function evaluateTimeline(t) {
     state.seis.plumbAngle = wave.dx * 1.15;
     state.seis.waterTilt = wave.dx * 0.35;
 
-    // Locked tripod cameras on BOTH halves so 100% of visible motion is physical shake-table & house response!
-    state.camTop = { pos: [3.15, 2.05, 4.95], target: [0, 1.08, 0], fov: 44 };
-    state.camBot = { pos: [3.15, 2.05, 4.95], target: [0, 1.08, 0], fov: 44 };
+    // Locked tripod cameras on BOTH halves with generous roof headroom & soil base visibility!
+    state.camTop = { pos: [3.65, 2.25, 5.45], target: [0, 1.28, 0], fov: 45 };
+    state.camBot = { pos: [3.65, 2.25, 5.45], target: [0, 1.28, 0], fov: 45 };
     return state;
   }
 

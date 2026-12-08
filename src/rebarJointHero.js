@@ -34,19 +34,36 @@ export function createRebarJointHero(mats) {
   }
 
   // Dedicated dynamic materials for macro hero storytelling (zero interference with main house)
-  const coreMat = mats.concrete.clone();
+  // Translucent cutaway concrete core so 135° inward hooks plunging into the core are 100% VISIBLE!
+  const coreMat = new THREE.MeshPhysicalMaterial({
+    color: 0xDDD8CE,
+    roughness: 0.55,
+    metalness: 0.0,
+    transparent: true,
+    opacity: 0.34,
+    depthWrite: false,
+  });
   const hookMat = mats.rebar.clone();
   const ringMat = mats.concrete.clone();
 
-  // 1. Confined Inner Concrete Core (subtly bulges outward under simulated quake compression!)
+  // 1. Confined Inner Concrete Core (translucent cutaway so 135° inward hook tails read unmistakably!)
   const coreMesh = new THREE.Mesh(
     new RoundedBoxGeometry(0.46, 1.46, 0.46, 3, 0.03),
     coreMat
   );
   coreMesh.position.set(0, -0.02, 0);
-  coreMesh.castShadow = true;
-  coreMesh.receiveShadow = true;
+  coreMesh.renderOrder = 2;
   root.add(coreMesh);
+
+  // Solid inner core rear-left wedge so concrete mass still feels substantial behind the hooks
+  const coreRearSolid = new THREE.Mesh(
+    new RoundedBoxGeometry(0.32, 1.44, 0.32, 2, 0.02),
+    mats.concrete
+  );
+  coreRearSolid.position.set(-0.08, -0.02, -0.08);
+  coreRearSolid.castShadow = true;
+  coreRearSolid.receiveShadow = true;
+  root.add(coreRearSolid);
 
   // Outer Concrete Cover Cutaway Backing (rear-left L-shell grounding the rebar in real concrete)
   const coverBack = new THREE.Mesh(
@@ -103,8 +120,8 @@ export function createRebarJointHero(mats) {
   const loopGeo = new THREE.TubeGeometry(loopCurve, 44, sR, 10, false);
 
   // Hook tail geometry extending along +X from pivot (0,0,0), rotated around Y by hook angle!
-  const tailLen = 0.21;
-  const tailGeo = new THREE.CylinderGeometry(sR, sR, tailLen, 10);
+  const tailLen = 0.25;
+  const tailGeo = new THREE.CylinderGeometry(sR * 1.08, sR * 1.08, tailLen, 12);
   tailGeo.rotateZ(-Math.PI / 2);
   tailGeo.translate(tailLen * 0.5, 0, 0);
 
@@ -199,7 +216,7 @@ export function createRebarJointHero(mats) {
   const baseRebarCol = new THREE.Color(0xFFFFFF);
   const failRed = new THREE.Color(PALETTE.stressCompress);
   const safeTeal = new THREE.Color(PALETTE.stressSafe);
-  const baseConcCol = new THREE.Color(0xFFFFFF);
+  const baseConcCol = new THREE.Color(0xDDD8CE);
 
   /**
    * @param {object} state
@@ -216,18 +233,20 @@ export function createRebarJointHero(mats) {
     const pry = clamp(pryOpen, 0, 1);
 
     // Concrete core visibly swells slightly outward when 90° hook fails to confine it
-    const bulge = 1.0 + pry * 0.13 * (1 - hm);
+    const bulge = 1.0 + pry * 0.14 * (1 - hm);
     coreMesh.scale.set(bulge, 1, bulge);
-    coreMat.color.copy(baseConcCol).lerp(failRed, pry * 0.42 * (1 - hm));
+    coreMat.color.copy(baseConcCol).lerp(failRed, pry * 0.58 * (1 - hm));
+    coreMat.opacity = lerp(0.38, 0.24, hm);
 
-    // Stirrup hook angles:
-    //   90° closed:  upper = PI (180°, along -X), lower = PI*0.5 (90°, along -Z)
-    //   90° PRIED:   upper = PI * 1.28 (splaying out +Z), lower = PI * 0.22 (splaying out +X)
-    //   135° LOCKED: upper = PI * 0.78 (inward into core!), lower = PI * 0.72 (inward into core!)
-    const upperAngle90 = Math.PI + pry * 0.95;
-    const lowerAngle90 = Math.PI * 0.5 - pry * 0.95;
-    const upperAngle135 = Math.PI * 0.78;
-    const lowerAngle135 = Math.PI * 0.72;
+    // Stirrup hook angles in Three.js Y-up (right-handed, rotation.y rotates +X -> -Z):
+    //   rotation.y = PI       -> points along (-X,  0) = 90° along front face
+    //   rotation.y = PI*0.5   -> points along ( 0, -Z) = 90° along right face
+    //   rotation.y = PI*0.75  -> points along (-X, -Z) = TRUE 135° inward diagonal into core!
+    //   When 90° pries open: upper rotates toward +Z (PI*1.32), lower rotates toward +X (PI*0.18)
+    const upperAngle90 = Math.PI + pry * 0.98;
+    const lowerAngle90 = Math.PI * 0.5 - pry * 0.98;
+    const upperAngle135 = Math.PI * 0.80;
+    const lowerAngle135 = Math.PI * 0.70;
 
     const uAng = lerp(upperAngle90, upperAngle135, hm);
     const lAng = lerp(lowerAngle90, lowerAngle135, hm);

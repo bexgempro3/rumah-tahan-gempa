@@ -299,33 +299,38 @@ export function createConventionalHouse(mats) {
       scale: 0.75 + rng() * 0.45,
     });
 
-    const tone = (rng() - 0.5) * 0.14;
-    tmpCol.setRGB(0.72 + tone, 0.36 + tone * 0.5, 0.26 + tone * 0.4);
+    // Proper sRGB -> linear terracotta color matching brickWall texture!
+    tmpCol.setHex(PALETTE.terracotta);
+    tmpCol.offsetHSL((rng() - 0.5) * 0.02, (rng() - 0.5) * 0.08, (rng() - 0.5) * 0.08);
     debrisMesh.setColorAt(i, tmpCol);
   }
   debrisMesh.instanceColor.needsUpdate = true;
   root.add(debrisMesh);
 
-  // 7. Expanding Limestone Dust Puffs (32 InstancedMesh soft matte clouds)
-  const DUST_COUNT = 32;
-  const dustGeo = new THREE.IcosahedronGeometry(0.24, 1);
-  const dustMesh = new THREE.InstancedMesh(dustGeo, mats.dust, DUST_COUNT);
-  dustMesh.frustumCulled = false;
-  const dustSeeds = Array.from({ length: DUST_COUNT }, (_, i) => {
+  // 7. Expanding Soft-Feathered Limestone Dust Puffs (24 camera-facing radial sprites — zero polygon balls!)
+  const DUST_COUNT = 24;
+  const dustGroup = new THREE.Group();
+  root.add(dustGroup);
+  const dustSprites = Array.from({ length: DUST_COUNT }, (_, i) => {
     const a = (i / DUST_COUNT) * Math.PI * 2 + rng() * 0.5;
-    const rad = 0.45 + rng() * 1.15;
+    const rad = 0.55 + rng() * 1.15;
+    const spMat = mats.dust.clone();
+    const sp = new THREE.Sprite(spMat);
+    sp.visible = false;
+    dustGroup.add(sp);
     return {
+      sp,
+      mat: spMat,
       x0: Math.cos(a) * rad,
-      y0: 0.25 + rng() * 2.0,
-      z0: Math.sin(a) * rad + 0.25,
-      vx: Math.cos(a) * (0.45 + rng() * 0.55),
-      vy: 0.35 + rng() * 0.55,
-      vz: Math.sin(a) * (0.45 + rng() * 0.55),
-      delay: rng() * 0.38,
-      maxScale: 0.8 + rng() * 1.35,
+      y0: 0.25 + rng() * 1.85,
+      z0: Math.sin(a) * rad + 0.35,
+      vx: Math.cos(a) * (0.45 + rng() * 0.50),
+      vy: 0.28 + rng() * 0.48,
+      vz: Math.sin(a) * (0.45 + rng() * 0.50),
+      delay: rng() * 0.45,
+      maxScale: 0.85 + rng() * 1.15,
     };
   });
-  root.add(dustMesh);
 
   const dummy = new THREE.Object3D();
 
@@ -443,32 +448,29 @@ export function createConventionalHouse(mats) {
       debrisMesh.instanceMatrix.needsUpdate = true;
     }
 
-    // Expanding limestone dust puffs
-    dustMesh.visible = debrisTime > 0.02 || c > 0.35;
-    if (dustMesh.visible) {
-      const dtBase = Math.max(debrisTime, Math.max(0, c - 0.35) * 0.9);
+    // Expanding soft-feathered limestone dust puffs (strictly during collapse/debris release!)
+    const showDust = col > 0.06 && debrisTime > 0.02;
+    dustGroup.visible = showDust;
+    if (showDust) {
       for (let i = 0; i < DUST_COUNT; i++) {
-        const p = dustSeeds[i];
-        const lt = Math.max(0, dtBase - p.delay);
+        const p = dustSprites[i];
+        const lt = Math.max(0, debrisTime - p.delay);
         if (lt <= 0.001 || lt > 3.2) {
-          dummy.scale.setScalar(0.0001);
-          dummy.position.set(0, -10, 0);
+          p.sp.visible = false;
         } else {
-          const grow = smoothstep(0, 0.65, lt);
-          const fade = 1 - smoothstep(1.2, 3.1, lt);
-          const sc = p.maxScale * (0.25 + 0.95 * grow) * fade;
-          dummy.position.set(
-            p.x0 + p.vx * lt * 0.75,
-            p.y0 + p.vy * lt * 0.45,
-            p.z0 + p.vz * lt * 0.75
+          p.sp.visible = true;
+          const grow = smoothstep(0, 0.75, lt);
+          const fade = 1 - smoothstep(1.1, 3.1, lt);
+          const sc = p.maxScale * (0.35 + 0.95 * grow);
+          p.sp.position.set(
+            p.x0 + p.vx * lt * 0.72,
+            p.y0 + p.vy * lt * 0.42,
+            p.z0 + p.vz * lt * 0.72
           );
-          dummy.rotation.set(lt * 0.4, lt * 0.6, i);
-          dummy.scale.setScalar(Math.max(0.0001, sc));
+          p.sp.scale.set(sc, sc, 1);
+          p.mat.opacity = clamp(fade * 0.58 * clamp(col * 1.5, 0.2, 1.0), 0.0, 0.62);
         }
-        dummy.updateMatrix();
-        dustMesh.setMatrixAt(i, dummy.matrix);
       }
-      dustMesh.instanceMatrix.needsUpdate = true;
     }
   }
 

@@ -68,9 +68,17 @@ export function createBaseIsolator(mats) {
   const lowerGroup = new THREE.Group();
   root.add(lowerGroup);
 
+  const bedrockMats = [
+    mats.soilSide,
+    mats.soilSide,
+    mats.soilTop,
+    mats.soilSide,
+    mats.soilSide,
+    mats.soilSide,
+  ];
   const bedrockBlock = new THREE.Mesh(
-    new RoundedBoxGeometry(1.75, 0.34, 1.55, 3, 0.02),
-    mats.soilSide
+    new THREE.BoxGeometry(1.75, 0.34, 1.55),
+    bedrockMats
   );
   bedrockBlock.position.y = -0.56;
   bedrockBlock.castShadow = true;

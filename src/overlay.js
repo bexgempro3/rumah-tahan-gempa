@@ -151,7 +151,7 @@ export function createOverlay(canvas) {
     ctx.restore();
   }
 
-  function drawSplitChrome(W, H, accelG, t) {
+  function drawSplitChrome(W, H, accelG, t, titleAlpha = 0) {
     const midY = H * 0.5;
     ctx.save();
 
@@ -159,37 +159,69 @@ export function createOverlay(canvas) {
     ctx.fillStyle = "#1E232A";
     ctx.fillRect(0, midY - 1.5, W, 3);
 
-    // Compact editorial viewport legends inside TikTok/Reels safe zones (no web cards!)
+    // Compact editorial viewport legends inside TikTok/Reels safe zones (fade top label clear of opening title!)
     ctx.textAlign = "left";
     ctx.textBaseline = "middle";
 
-    // Top viewport label (y = 178, safely below top 12% bar)
-    ctx.fillStyle = PALETTE.accentRed;
-    ctx.beginPath();
-    ctx.arc(44, 178, 5, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.font = '500 14px "IBM Plex Mono", monospace';
-    ctx.fillStyle = PALETTE.inkDark;
-    ctx.fillText("ATAS · RUMAH KONVENSIONAL", 58, 178);
+    const topLabelAlpha = clamp(1 - titleAlpha * 2.2, 0, 1);
+    if (topLabelAlpha > 0.02) {
+      ctx.save();
+      ctx.globalAlpha = topLabelAlpha;
+      // Subtle feathered alabaster wash behind label so it stays sharp over bright/dark sky & bricks
+      const tg = ctx.createLinearGradient(28, 178, 320, 178);
+      tg.addColorStop(0.0, "rgba(234, 228, 217, 0.85)");
+      tg.addColorStop(0.78, "rgba(234, 228, 217, 0.72)");
+      tg.addColorStop(1.0, "rgba(234, 228, 217, 0.0)");
+      ctx.fillStyle = tg;
+      ctx.fillRect(28, 164, 292, 28);
+
+      ctx.fillStyle = PALETTE.accentRed;
+      ctx.beginPath();
+      ctx.arc(44, 178, 5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.font = '500 14px "IBM Plex Mono", monospace';
+      ctx.fillStyle = PALETTE.inkDark;
+      ctx.fillText("ATAS · RUMAH KONVENSIONAL", 58, 178);
+      ctx.restore();
+    }
 
     // Bottom viewport label (y = midY + 26 = 666)
+    const bg = ctx.createLinearGradient(28, midY + 26, 330, midY + 26);
+    bg.addColorStop(0.0, "rgba(234, 228, 217, 0.85)");
+    bg.addColorStop(0.78, "rgba(234, 228, 217, 0.72)");
+    bg.addColorStop(1.0, "rgba(234, 228, 217, 0.0)");
+    ctx.fillStyle = bg;
+    ctx.fillRect(28, midY + 12, 302, 28);
+
     ctx.fillStyle = PALETTE.accentTeal;
     ctx.beginPath();
     ctx.arc(44, midY + 26, 5, 0, Math.PI * 2);
     ctx.fill();
+    ctx.font = '500 14px "IBM Plex Mono", monospace';
     ctx.fillStyle = PALETTE.inkDark;
     ctx.fillText("BAWAH · RUMAH TAHAN GEMPA", 58, midY + 26);
 
     // Live architectural seismograph waveform embedded cleanly on right half of center divider
-    const traceX0 = W - 260;
-    const traceW = 190;
+    const boxX = W - 266;
+    const boxW = 228;
+    const traceX0 = boxX + 54;
+    const traceW = boxW - 64;
     const traceY = midY;
 
-    // Subtle light backing strip strictly behind the needle trace
-    ctx.fillStyle = "rgba(234, 228, 217, 0.88)";
-    ctx.fillRect(traceX0 - 8, traceY - 22, traceW + 16, 44);
-    ctx.strokeStyle = "rgba(30, 35, 42, 0.25)";
+    // Clean alabaster telemetry strip housing BOTH G-readout and waveform trace (never collides with 3D!)
+    ctx.fillStyle = "rgba(234, 228, 217, 0.92)";
+    ctx.fillRect(boxX, traceY - 21, boxW, 42);
+    ctx.strokeStyle = "rgba(30, 35, 42, 0.30)";
     ctx.lineWidth = 1;
+    ctx.strokeRect(boxX + 0.5, traceY - 20.5, boxW - 1, 41);
+
+    // Numeric G-force readout tucked neatly inside left of strip
+    ctx.font = '500 12.5px "IBM Plex Mono", monospace';
+    ctx.fillStyle = accelG > 0.22 ? PALETTE.accentRed : PALETTE.inkDark;
+    ctx.textAlign = "left";
+    ctx.fillText(`${accelG.toFixed(2)}g`, boxX + 9, traceY + 0.5);
+
+    ctx.strokeStyle = "rgba(30, 35, 42, 0.22)";
     ctx.beginPath();
     ctx.moveTo(traceX0, traceY);
     ctx.lineTo(traceX0 + traceW, traceY);
@@ -197,9 +229,9 @@ export function createOverlay(canvas) {
 
     // Deterministic seismic waveform trace scrolling left-to-right
     ctx.strokeStyle = accelG > 0.22 ? PALETTE.accentRed : "#1E232A";
-    ctx.lineWidth = 1.8;
+    ctx.lineWidth = 1.85;
     ctx.beginPath();
-    const amp = clamp(accelG * 34, 1.2, 18);
+    const amp = clamp(accelG * 34, 1.2, 16.5);
     for (let i = 0; i <= 48; i++) {
       const frac = i / 48;
       const px = traceX0 + frac * traceW;
@@ -214,12 +246,6 @@ export function createOverlay(canvas) {
       else ctx.lineTo(px, py);
     }
     ctx.stroke();
-
-    // Numeric G-force readout
-    ctx.font = '500 12px "IBM Plex Mono", monospace';
-    ctx.fillStyle = PALETTE.inkDark;
-    ctx.textAlign = "right";
-    ctx.fillText(`${accelG.toFixed(2)}g`, traceX0 - 16, traceY + 1);
 
     ctx.restore();
   }
@@ -254,25 +280,33 @@ export function createOverlay(canvas) {
         ctx.stroke();
       }
 
+      // Soft-feathered editorial alabaster wash strictly behind the 2 label lines (unboxed!)
+      ctx.font = '500 16px "IBM Plex Mono", monospace';
+      const wMain = ctx.measureText(c.text).width;
+      ctx.font = '400 14px "Plus Jakarta Sans", sans-serif';
+      const wSub = c.sub ? ctx.measureText(c.sub).width : 0;
+      const washW = Math.min(540, Math.max(wMain, wSub) + 46);
+      const wg = ctx.createLinearGradient(x - 6, y, x + washW, y);
+      wg.addColorStop(0.0, "rgba(234, 228, 217, 0.88)");
+      wg.addColorStop(0.82, "rgba(234, 228, 217, 0.78)");
+      wg.addColorStop(1.0, "rgba(234, 228, 217, 0.0)");
+      ctx.fillStyle = wg;
+      ctx.fillRect(x - 6, y - 16, washW, 48);
+
       // Vertical accent tick mark (pure architectural notation — no rounded box!)
       ctx.fillStyle = c.color || PALETTE.inkDark;
-      ctx.fillRect(x, y - 10, 3.5, 36);
+      ctx.fillRect(x, y - 11, 3.5, 38);
 
       ctx.textAlign = "left";
       ctx.textBaseline = "alphabetic";
-      ctx.font = '500 15px "IBM Plex Mono", monospace';
+      ctx.font = '500 16px "IBM Plex Mono", monospace';
       ctx.fillStyle = PALETTE.inkDark;
-      // Soft halo for readability across sunlit concrete/terracotta
-      ctx.lineWidth = 4;
-      ctx.strokeStyle = "rgba(234, 228, 217, 0.85)";
-      ctx.strokeText(c.text, x + 12, y + 4);
       ctx.fillText(c.text, x + 12, y + 4);
 
       if (c.sub) {
-        ctx.font = '400 13.5px "Plus Jakarta Sans", sans-serif';
-        ctx.fillStyle = "#3A4048";
-        ctx.strokeText(c.sub, x + 12, y + 23);
-        ctx.fillText(c.sub, x + 12, y + 23);
+        ctx.font = '400 14px "Plus Jakarta Sans", sans-serif';
+        ctx.fillStyle = "#2F353D";
+        ctx.fillText(c.sub, x + 12, y + 24);
       }
 
       ctx.restore();
@@ -329,7 +363,7 @@ export function createOverlay(canvas) {
     if (!ovState) return;
 
     if (ovState.splitActive) {
-      drawSplitChrome(W, H, ovState.seismographG || 0, ovState.seismographT || 0);
+      drawSplitChrome(W, H, ovState.seismographG || 0, ovState.seismographT || 0, ovState.titleAlpha || 0);
     }
     drawCallouts(ovState.callouts);
     drawTitle(W, ovState.titleAlpha || 0);

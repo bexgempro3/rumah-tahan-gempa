@@ -219,10 +219,10 @@ async function boot() {
           });
         },
         cams: {
-          front: { pos: [1.55, 0.25, 1.65], target: [0.08, 0.05, 0.08], fov: 38 },
-          "three-quarter": { pos: [1.75, 0.55, 1.85], target: [0.0, 0.12, 0.0], fov: 38 },
-          side: { pos: [2.15, 0.22, 0.15], target: [0.0, 0.05, 0.0], fov: 38 },
-          detail: { pos: [1.15, 0.18, 1.18], target: [0.18, 0.0, 0.18], fov: 32 },
+          front: { pos: [1.55, 0.72, 1.65], target: [0.06, 0.05, 0.06], fov: 38 },
+          "three-quarter": { pos: [1.75, 0.92, 1.85], target: [0.0, 0.08, 0.0], fov: 38 },
+          side: { pos: [2.15, 0.55, 0.25], target: [0.0, 0.05, 0.0], fov: 38 },
+          detail: { pos: [1.15, 0.78, 1.18], target: [0.12, 0.02, 0.12], fov: 34 },
         },
       },
       baseIsolator: {

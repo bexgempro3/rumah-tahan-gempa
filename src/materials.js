@@ -231,12 +231,11 @@ export function createMaterials(tex) {
     clearcoat: 1.0,
   });
 
-  const dust = new THREE.MeshStandardMaterial({
-    color: 0xDDD6C8,
-    roughness: 1.0,
-    metalness: 0.0,
+  const dust = new THREE.SpriteMaterial({
+    map: tex.dustPuff,
+    color: 0xE6DDD0,
     transparent: true,
-    opacity: 0.58,
+    opacity: 0.72,
     depthWrite: false,
   });
 

@@ -126,25 +126,30 @@ export function createEnvironment(renderer, scene, mats) {
   fillLight.position.set(-5.0, 2.8, 6.5);
   scene.add(fillLight);
 
-  // 5. Drifting Sunlit Studio Dust Motes (InstancedMesh, zero per-frame allocations)
-  const MOTE_COUNT = 80;
+  // 5. Drifting Sunlit Studio Dust Motes (kept tiny & outside macro close-up corridors!)
+  const MOTE_COUNT = 64;
   const rng = mulberry32(909);
-  const moteData = Array.from({ length: MOTE_COUNT }, () => ({
-    x0: (rng() - 0.5) * 7.2,
-    y0: -0.9 + rng() * 5.2,
-    z0: (rng() - 0.5) * 6.5,
-    ampX: 0.08 + rng() * 0.16,
-    ampY: 0.06 + rng() * 0.12,
-    freq: 0.18 + rng() * 0.32,
-    phase: rng() * Math.PI * 2,
-    scale: 0.007 + rng() * 0.011,
-  }));
+  const moteData = Array.from({ length: MOTE_COUNT }, () => {
+    // Keep motes in outer architectural atmosphere ring (r = 2.0..5.2m) so none photobomb macro close-ups
+    const ang = rng() * Math.PI * 2;
+    const rad = 2.1 + rng() * 3.2;
+    return {
+      x0: Math.cos(ang) * rad,
+      y0: -0.6 + rng() * 4.8,
+      z0: Math.sin(ang) * rad,
+      ampX: 0.06 + rng() * 0.12,
+      ampY: 0.05 + rng() * 0.10,
+      freq: 0.16 + rng() * 0.28,
+      phase: rng() * Math.PI * 2,
+      scale: 0.0032 + rng() * 0.0042,
+    };
+  });
 
   const moteGeo = new THREE.SphereGeometry(1, 6, 6);
   const moteMat = new THREE.MeshBasicMaterial({
     color: 0xFFF8E8,
     transparent: true,
-    opacity: 0.42,
+    opacity: 0.26,
     depthWrite: false,
   });
   const motes = new THREE.InstancedMesh(moteGeo, moteMat, MOTE_COUNT);
