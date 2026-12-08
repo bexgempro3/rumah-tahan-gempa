@@ -1,0 +1,3116 @@
+{
+  "model": "whisper-large-v3",
+  "duration": 165.85000633599998,
+  "text": " Dua rumah berdiri di tanah yang sama. Begitu gempa besar mengguncang, yang satu rata dalam hitungan detik, sementara satunya tetap utuh. Kenapa bisa beda? Gempa merobohkan rumah lewat inersia. Saat gelombang P menghentak dari bawah, lalu gelombang S menggeser tanah ke samping, atap berat tertinggal di atas. Dinding batam membelah membentuk retak silang, sudutnya terlepas, lalu atap ambruk ke dalam. Membangun rumah tahan gempa dimulai dari dasar Pondasi ditanam mencapai tanah keras, di atas pasir dan kerikil Lalu semua titiknya diikat balok beton bertulang bernama sloof Agar seluruh pondasi bergerak serempak Dari sloof, bangkit rangka kolom dengan besi ulir bergerigi Agar mencengkeram beton tanpa selip Perhatikan cincin besinya atau sengkang Di ujung bawah dan atas kolom, jaraknya dibuat jauh lebih rapat karena gaya lentur gempa paling besar di sana. Daktil kecil di sambungan kolom ini sering menentukan keselamatan. Jika ujung sengkang cuma ditekuk 90 derajat, tekanan beton saat gempa bisa memaksanya terbuka. Maka ujungnya wajib ditekuk 135 derajat masuk ke inti beton. Lalu puncak kolom dikunci balok ring balk. Dinding bata tidak boleh sekedar menempel. Setiap 6 lapis besi angkur ditanam mengikat bata ke kolom supaya tembok tidak roboh keluar Denah pun dibuat simetris karena bentuk huruf L mudah terpuntir di surut dalamnya Di bagian atas berlaku hukum fisika sederhana, makin berat atap, makin keras gaya guncangannya Mengganti genteng berat dengan rangka atap baja ringan, memangkas masa puncak, sekaligus tetap terikat kuat kering balk Sekarang kita uji keduanya di meja getar dengan gelombang gempa identik Di atas, rumah biasa retak silang, sudutnya terlepas, lalu atap beratnya amruk Di bawah, rumah tahan gempa bergoyang serempak sebagai satu kotak utuh Rahasianya adalah daktilitas, kemampuan struktur melentur tanpa patah mendadak Saat rangka miring, besi ulir menahan gaya tarik Sementara beton yang terkurung sengkang rapat 135 derajat menahan tekan Energi gempa diserap lewat kelenturan terkendali Untuk perlindungan tingkat lanjut, bangunan modern memakai base isolator di bawah fondasi Bantalan berlapis karet vulkanisir, plat baja, dan inti timbal ini melentur menggeser beban horizontal Tanah di bawah berguncang liar, tapi lantai dan air di atasnya nyaris tenang Rumah tahan gempa tidak melawan kekuatan bumi dengan kekakuan Ia mengikat seluruh bagiannya jadi satu kesatuan, lalu lentur menari mengikuti gitaran.",
+  "words": [
+    {
+      "word": "Dua",
+      "start": 0,
+      "end": 0.32
+    },
+    {
+      "word": "rumah",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "word": "berdiri",
+      "start": 0.64,
+      "end": 1.28
+    },
+    {
+      "word": "di",
+      "start": 1.28,
+      "end": 1.48
+    },
+    {
+      "word": "tanah",
+      "start": 1.48,
+      "end": 1.7
+    },
+    {
+      "word": "yang",
+      "start": 1.7,
+      "end": 1.88
+    },
+    {
+      "word": "sama.",
+      "start": 1.88,
+      "end": 2.88
+    },
+    {
+      "word": "Begitu",
+      "start": 2.88,
+      "end": 3.26
+    },
+    {
+      "word": "gempa",
+      "start": 3.26,
+      "end": 3.56
+    },
+    {
+      "word": "besar",
+      "start": 3.56,
+      "end": 3.86
+    },
+    {
+      "word": "mengguncang,",
+      "start": 3.86,
+      "end": 4.92
+    },
+    {
+      "word": "yang",
+      "start": 4.92,
+      "end": 5.06
+    },
+    {
+      "word": "satu",
+      "start": 5.06,
+      "end": 5.26
+    },
+    {
+      "word": "rata",
+      "start": 5.26,
+      "end": 5.58
+    },
+    {
+      "word": "dalam",
+      "start": 5.58,
+      "end": 5.84
+    },
+    {
+      "word": "hitungan",
+      "start": 5.84,
+      "end": 6.18
+    },
+    {
+      "word": "detik,",
+      "start": 6.18,
+      "end": 6.86
+    },
+    {
+      "word": "sementara",
+      "start": 6.86,
+      "end": 7.28
+    },
+    {
+      "word": "satunya",
+      "start": 7.28,
+      "end": 7.8
+    },
+    {
+      "word": "tetap",
+      "start": 7.8,
+      "end": 8.38
+    },
+    {
+      "word": "utuh.",
+      "start": 8.38,
+      "end": 9.18
+    },
+    {
+      "word": "Kenapa",
+      "start": 9.58,
+      "end": 9.88
+    },
+    {
+      "word": "bisa",
+      "start": 9.88,
+      "end": 10.1
+    },
+    {
+      "word": "beda?",
+      "start": 10.1,
+      "end": 10.38
+    },
+    {
+      "word": "Gempa",
+      "start": 11.74,
+      "end": 12.04
+    },
+    {
+      "word": "merobohkan",
+      "start": 12.04,
+      "end": 12.62
+    },
+    {
+      "word": "rumah",
+      "start": 12.62,
+      "end": 12.98
+    },
+    {
+      "word": "lewat",
+      "start": 12.98,
+      "end": 13.4
+    },
+    {
+      "word": "inersia.",
+      "start": 13.4,
+      "end": 14.64
+    },
+    {
+      "word": "Saat",
+      "start": 14.64,
+      "end": 14.88
+    },
+    {
+      "word": "gelombang",
+      "start": 14.88,
+      "end": 15.24
+    },
+    {
+      "word": "P",
+      "start": 15.24,
+      "end": 15.46
+    },
+    {
+      "word": "menghentak",
+      "start": 15.46,
+      "end": 16.02
+    },
+    {
+      "word": "dari",
+      "start": 16.02,
+      "end": 16.22
+    },
+    {
+      "word": "bawah,",
+      "start": 16.22,
+      "end": 16.62
+    },
+    {
+      "word": "lalu",
+      "start": 16.62,
+      "end": 17.04
+    },
+    {
+      "word": "gelombang",
+      "start": 17.04,
+      "end": 17.42
+    },
+    {
+      "word": "S",
+      "start": 17.42,
+      "end": 17.72
+    },
+    {
+      "word": "menggeser",
+      "start": 17.72,
+      "end": 18.34
+    },
+    {
+      "word": "tanah",
+      "start": 18.34,
+      "end": 18.64
+    },
+    {
+      "word": "ke",
+      "start": 18.64,
+      "end": 18.8
+    },
+    {
+      "word": "samping,",
+      "start": 18.8,
+      "end": 19.76
+    },
+    {
+      "word": "atap",
+      "start": 19.76,
+      "end": 19.98
+    },
+    {
+      "word": "berat",
+      "start": 19.98,
+      "end": 20.28
+    },
+    {
+      "word": "tertinggal",
+      "start": 20.28,
+      "end": 20.8
+    },
+    {
+      "word": "di",
+      "start": 20.8,
+      "end": 20.98
+    },
+    {
+      "word": "atas.",
+      "start": 20.98,
+      "end": 21.22
+    },
+    {
+      "word": "Dinding",
+      "start": 22.08,
+      "end": 22.24
+    },
+    {
+      "word": "batam",
+      "start": 22.24,
+      "end": 22.48
+    },
+    {
+      "word": "membelah",
+      "start": 22.48,
+      "end": 22.88
+    },
+    {
+      "word": "membentuk",
+      "start": 22.88,
+      "end": 23.24
+    },
+    {
+      "word": "retak",
+      "start": 23.24,
+      "end": 23.5
+    },
+    {
+      "word": "silang,",
+      "start": 23.5,
+      "end": 24.26
+    },
+    {
+      "word": "sudutnya",
+      "start": 24.26,
+      "end": 24.56
+    },
+    {
+      "word": "terlepas,",
+      "start": 24.56,
+      "end": 25.44
+    },
+    {
+      "word": "lalu",
+      "start": 25.44,
+      "end": 25.58
+    },
+    {
+      "word": "atap",
+      "start": 25.58,
+      "end": 25.96
+    },
+    {
+      "word": "ambruk",
+      "start": 25.96,
+      "end": 26.42
+    },
+    {
+      "word": "ke",
+      "start": 26.42,
+      "end": 26.6
+    },
+    {
+      "word": "dalam.",
+      "start": 26.6,
+      "end": 26.78
+    },
+    {
+      "word": "Membangun",
+      "start": 26.78,
+      "end": 28.3
+    },
+    {
+      "word": "rumah",
+      "start": 28.3,
+      "end": 28.6
+    },
+    {
+      "word": "tahan",
+      "start": 28.6,
+      "end": 28.88
+    },
+    {
+      "word": "gempa",
+      "start": 28.88,
+      "end": 29.26
+    },
+    {
+      "word": "dimulai",
+      "start": 29.26,
+      "end": 29.98
+    },
+    {
+      "word": "dari",
+      "start": 29.98,
+      "end": 30.2
+    },
+    {
+      "word": "dasar",
+      "start": 30.2,
+      "end": 30.6
+    },
+    {
+      "word": "Pondasi",
+      "start": 31.16,
+      "end": 31.52
+    },
+    {
+      "word": "ditanam",
+      "start": 31.52,
+      "end": 31.94
+    },
+    {
+      "word": "mencapai",
+      "start": 31.94,
+      "end": 32.32
+    },
+    {
+      "word": "tanah",
+      "start": 32.32,
+      "end": 32.58
+    },
+    {
+      "word": "keras,",
+      "start": 32.58,
+      "end": 33.22
+    },
+    {
+      "word": "di",
+      "start": 33.22,
+      "end": 33.38
+    },
+    {
+      "word": "atas",
+      "start": 33.38,
+      "end": 33.48
+    },
+    {
+      "word": "pasir",
+      "start": 33.48,
+      "end": 33.9
+    },
+    {
+      "word": "dan",
+      "start": 33.9,
+      "end": 34.12
+    },
+    {
+      "word": "kerikil",
+      "start": 34.12,
+      "end": 34.52
+    },
+    {
+      "word": "Lalu",
+      "start": 35.22,
+      "end": 35.62
+    },
+    {
+      "word": "semua",
+      "start": 35.62,
+      "end": 35.98
+    },
+    {
+      "word": "titiknya",
+      "start": 35.98,
+      "end": 36.42
+    },
+    {
+      "word": "diikat",
+      "start": 36.42,
+      "end": 36.82
+    },
+    {
+      "word": "balok",
+      "start": 36.82,
+      "end": 37.28
+    },
+    {
+      "word": "beton",
+      "start": 37.28,
+      "end": 37.6
+    },
+    {
+      "word": "bertulang",
+      "start": 37.6,
+      "end": 38.08
+    },
+    {
+      "word": "bernama",
+      "start": 38.08,
+      "end": 38.52
+    },
+    {
+      "word": "sloof",
+      "start": 38.52,
+      "end": 38.88
+    },
+    {
+      "word": "Agar",
+      "start": 38.9,
+      "end": 39.52
+    },
+    {
+      "word": "seluruh",
+      "start": 39.52,
+      "end": 39.84
+    },
+    {
+      "word": "pondasi",
+      "start": 39.84,
+      "end": 40.32
+    },
+    {
+      "word": "bergerak",
+      "start": 40.32,
+      "end": 40.96
+    },
+    {
+      "word": "serempak",
+      "start": 40.96,
+      "end": 41.38
+    },
+    {
+      "word": "Dari",
+      "start": 42.02,
+      "end": 42.3
+    },
+    {
+      "word": "sloof,",
+      "start": 42.3,
+      "end": 43.08
+    },
+    {
+      "word": "bangkit",
+      "start": 43.08,
+      "end": 43.36
+    },
+    {
+      "word": "rangka",
+      "start": 43.36,
+      "end": 43.72
+    },
+    {
+      "word": "kolom",
+      "start": 43.72,
+      "end": 44.1
+    },
+    {
+      "word": "dengan",
+      "start": 44.1,
+      "end": 44.34
+    },
+    {
+      "word": "besi",
+      "start": 44.34,
+      "end": 44.6
+    },
+    {
+      "word": "ulir",
+      "start": 44.6,
+      "end": 44.9
+    },
+    {
+      "word": "bergerigi",
+      "start": 44.9,
+      "end": 45.48
+    },
+    {
+      "word": "Agar",
+      "start": 45.42,
+      "end": 46.04
+    },
+    {
+      "word": "mencengkeram",
+      "start": 46.04,
+      "end": 46.66
+    },
+    {
+      "word": "beton",
+      "start": 46.66,
+      "end": 47.02
+    },
+    {
+      "word": "tanpa",
+      "start": 47.02,
+      "end": 47.44
+    },
+    {
+      "word": "selip",
+      "start": 47.44,
+      "end": 47.74
+    },
+    {
+      "word": "Perhatikan",
+      "start": 47.7,
+      "end": 48.96
+    },
+    {
+      "word": "cincin",
+      "start": 48.96,
+      "end": 49.26
+    },
+    {
+      "word": "besinya",
+      "start": 49.26,
+      "end": 49.66
+    },
+    {
+      "word": "atau",
+      "start": 49.66,
+      "end": 49.88
+    },
+    {
+      "word": "sengkang",
+      "start": 49.88,
+      "end": 50.26
+    },
+    {
+      "word": "Di",
+      "start": 51.04,
+      "end": 51.26
+    },
+    {
+      "word": "ujung",
+      "start": 51.26,
+      "end": 51.42
+    },
+    {
+      "word": "bawah",
+      "start": 51.42,
+      "end": 51.72
+    },
+    {
+      "word": "dan",
+      "start": 51.72,
+      "end": 51.86
+    },
+    {
+      "word": "atas",
+      "start": 51.86,
+      "end": 52.1
+    },
+    {
+      "word": "kolom,",
+      "start": 52.1,
+      "end": 52.96
+    },
+    {
+      "word": "jaraknya",
+      "start": 52.96,
+      "end": 53.28
+    },
+    {
+      "word": "dibuat",
+      "start": 53.28,
+      "end": 53.62
+    },
+    {
+      "word": "jauh",
+      "start": 53.62,
+      "end": 53.98
+    },
+    {
+      "word": "lebih",
+      "start": 53.98,
+      "end": 54.22
+    },
+    {
+      "word": "rapat",
+      "start": 54.22,
+      "end": 54.52
+    },
+    {
+      "word": "karena",
+      "start": 54.66,
+      "end": 55.24
+    },
+    {
+      "word": "gaya",
+      "start": 55.24,
+      "end": 55.54
+    },
+    {
+      "word": "lentur",
+      "start": 55.54,
+      "end": 55.8
+    },
+    {
+      "word": "gempa",
+      "start": 55.8,
+      "end": 56.1
+    },
+    {
+      "word": "paling",
+      "start": 56.1,
+      "end": 56.5
+    },
+    {
+      "word": "besar",
+      "start": 56.5,
+      "end": 56.9
+    },
+    {
+      "word": "di",
+      "start": 56.9,
+      "end": 57.06
+    },
+    {
+      "word": "sana.",
+      "start": 57.06,
+      "end": 57.7
+    },
+    {
+      "word": "Daktil",
+      "start": 58.06,
+      "end": 58.28
+    },
+    {
+      "word": "kecil",
+      "start": 58.28,
+      "end": 58.58
+    },
+    {
+      "word": "di",
+      "start": 58.58,
+      "end": 58.74
+    },
+    {
+      "word": "sambungan",
+      "start": 58.74,
+      "end": 59.02
+    },
+    {
+      "word": "kolom",
+      "start": 59.02,
+      "end": 59.3
+    },
+    {
+      "word": "ini",
+      "start": 59.3,
+      "end": 59.54
+    },
+    {
+      "word": "sering",
+      "start": 59.54,
+      "end": 59.94
+    },
+    {
+      "word": "menentukan",
+      "start": 59.94,
+      "end": 60.32
+    },
+    {
+      "word": "keselamatan.",
+      "start": 60.32,
+      "end": 60.88
+    },
+    {
+      "word": "Jika",
+      "start": 61.74,
+      "end": 61.9
+    },
+    {
+      "word": "ujung",
+      "start": 61.9,
+      "end": 62.12
+    },
+    {
+      "word": "sengkang",
+      "start": 62.12,
+      "end": 62.48
+    },
+    {
+      "word": "cuma",
+      "start": 62.48,
+      "end": 62.78
+    },
+    {
+      "word": "ditekuk",
+      "start": 62.78,
+      "end": 63.14
+    },
+    {
+      "word": "90",
+      "start": 63.14,
+      "end": 63.7
+    },
+    {
+      "word": "derajat,",
+      "start": 63.7,
+      "end": 64.48
+    },
+    {
+      "word": "tekanan",
+      "start": 64.48,
+      "end": 64.74
+    },
+    {
+      "word": "beton",
+      "start": 64.74,
+      "end": 65.02
+    },
+    {
+      "word": "saat",
+      "start": 65.02,
+      "end": 65.26
+    },
+    {
+      "word": "gempa",
+      "start": 65.26,
+      "end": 65.64
+    },
+    {
+      "word": "bisa",
+      "start": 65.64,
+      "end": 66.06
+    },
+    {
+      "word": "memaksanya",
+      "start": 66.06,
+      "end": 66.56
+    },
+    {
+      "word": "terbuka.",
+      "start": 66.56,
+      "end": 67
+    },
+    {
+      "word": "Maka",
+      "start": 67.84,
+      "end": 68.02
+    },
+    {
+      "word": "ujungnya",
+      "start": 68.02,
+      "end": 68.4
+    },
+    {
+      "word": "wajib",
+      "start": 68.4,
+      "end": 68.88
+    },
+    {
+      "word": "ditekuk",
+      "start": 68.88,
+      "end": 69.24
+    },
+    {
+      "word": "135",
+      "start": 69.24,
+      "end": 70.24
+    },
+    {
+      "word": "derajat",
+      "start": 70.24,
+      "end": 70.9
+    },
+    {
+      "word": "masuk",
+      "start": 70.9,
+      "end": 71.34
+    },
+    {
+      "word": "ke",
+      "start": 71.34,
+      "end": 71.5
+    },
+    {
+      "word": "inti",
+      "start": 71.5,
+      "end": 71.64
+    },
+    {
+      "word": "beton.",
+      "start": 71.64,
+      "end": 71.88
+    },
+    {
+      "word": "Lalu",
+      "start": 72.56,
+      "end": 72.7
+    },
+    {
+      "word": "puncak",
+      "start": 72.7,
+      "end": 72.94
+    },
+    {
+      "word": "kolom",
+      "start": 72.94,
+      "end": 73.24
+    },
+    {
+      "word": "dikunci",
+      "start": 73.24,
+      "end": 73.82
+    },
+    {
+      "word": "balok",
+      "start": 73.82,
+      "end": 74.16
+    },
+    {
+      "word": "ring",
+      "start": 74.16,
+      "end": 74.38
+    },
+    {
+      "word": "balk.",
+      "start": 74.38,
+      "end": 74.58
+    },
+    {
+      "word": "Dinding",
+      "start": 75.3,
+      "end": 75.54
+    },
+    {
+      "word": "bata",
+      "start": 75.54,
+      "end": 75.92
+    },
+    {
+      "word": "tidak",
+      "start": 75.92,
+      "end": 76.48
+    },
+    {
+      "word": "boleh",
+      "start": 76.48,
+      "end": 76.8
+    },
+    {
+      "word": "sekedar",
+      "start": 76.8,
+      "end": 77.16
+    },
+    {
+      "word": "menempel.",
+      "start": 77.16,
+      "end": 77.6
+    },
+    {
+      "word": "Setiap",
+      "start": 78.64,
+      "end": 78.88
+    },
+    {
+      "word": "6",
+      "start": 78.88,
+      "end": 79.12
+    },
+    {
+      "word": "lapis,",
+      "start": 79.12,
+      "end": 80.04
+    },
+    {
+      "word": "besi",
+      "start": 80.04,
+      "end": 80.24
+    },
+    {
+      "word": "angkur",
+      "start": 80.24,
+      "end": 80.56
+    },
+    {
+      "word": "ditanam",
+      "start": 80.56,
+      "end": 81.12
+    },
+    {
+      "word": "mengikat",
+      "start": 81.12,
+      "end": 81.52
+    },
+    {
+      "word": "bata",
+      "start": 81.52,
+      "end": 81.78
+    },
+    {
+      "word": "ke",
+      "start": 81.78,
+      "end": 81.94
+    },
+    {
+      "word": "kolom,",
+      "start": 81.94,
+      "end": 82.86
+    },
+    {
+      "word": "supaya",
+      "start": 82.84,
+      "end": 83.18
+    },
+    {
+      "word": "tembok",
+      "start": 83.165,
+      "end": 83.525
+    },
+    {
+      "word": "tidak",
+      "start": 83.525,
+      "end": 83.745
+    },
+    {
+      "word": "roboh",
+      "start": 83.745,
+      "end": 84.005005
+    },
+    {
+      "word": "keluar",
+      "start": 84.005005,
+      "end": 84.305
+    },
+    {
+      "word": "Denah",
+      "start": 85.385,
+      "end": 85.685005
+    },
+    {
+      "word": "pun",
+      "start": 85.685005,
+      "end": 85.845
+    },
+    {
+      "word": "dibuat",
+      "start": 85.845,
+      "end": 86.125
+    },
+    {
+      "word": "simetris,",
+      "start": 86.125,
+      "end": 87.165
+    },
+    {
+      "word": "karena",
+      "start": 87.165,
+      "end": 87.325005
+    },
+    {
+      "word": "bentuk",
+      "start": 87.325005,
+      "end": 87.725006
+    },
+    {
+      "word": "huruf",
+      "start": 87.725006,
+      "end": 87.985
+    },
+    {
+      "word": "L",
+      "start": 87.985,
+      "end": 88.285
+    },
+    {
+      "word": "mudah",
+      "start": 88.285,
+      "end": 88.845
+    },
+    {
+      "word": "terpuntir",
+      "start": 88.845,
+      "end": 89.44501
+    },
+    {
+      "word": "di",
+      "start": 89.44501,
+      "end": 89.625
+    },
+    {
+      "word": "surut",
+      "start": 89.625,
+      "end": 89.745
+    },
+    {
+      "word": "dalamnya",
+      "start": 89.745,
+      "end": 90.125
+    },
+    {
+      "word": "Di",
+      "start": 90.865005,
+      "end": 91.065
+    },
+    {
+      "word": "bagian",
+      "start": 91.065,
+      "end": 91.305
+    },
+    {
+      "word": "atas",
+      "start": 91.305,
+      "end": 91.725006
+    },
+    {
+      "word": "berlaku",
+      "start": 91.725006,
+      "end": 92.285
+    },
+    {
+      "word": "hukum",
+      "start": 92.285,
+      "end": 92.605
+    },
+    {
+      "word": "fisika",
+      "start": 92.605,
+      "end": 93.045006
+    },
+    {
+      "word": "sederhana,",
+      "start": 93.045006,
+      "end": 94.285
+    },
+    {
+      "word": "makin",
+      "start": 94.285,
+      "end": 94.465004
+    },
+    {
+      "word": "berat",
+      "start": 94.465004,
+      "end": 94.725006
+    },
+    {
+      "word": "atap,",
+      "start": 94.725006,
+      "end": 95.485
+    },
+    {
+      "word": "makin",
+      "start": 95.485,
+      "end": 95.605
+    },
+    {
+      "word": "keras",
+      "start": 95.605,
+      "end": 95.865005
+    },
+    {
+      "word": "gaya",
+      "start": 95.865005,
+      "end": 96.105
+    },
+    {
+      "word": "guncangannya",
+      "start": 96.105,
+      "end": 96.58501
+    },
+    {
+      "word": "Mengganti",
+      "start": 96.385,
+      "end": 97.965004
+    },
+    {
+      "word": "genteng",
+      "start": 97.965004,
+      "end": 98.265
+    },
+    {
+      "word": "berat",
+      "start": 98.265,
+      "end": 98.625
+    },
+    {
+      "word": "dengan",
+      "start": 98.625,
+      "end": 98.885
+    },
+    {
+      "word": "rangka",
+      "start": 98.885,
+      "end": 99.225006
+    },
+    {
+      "word": "atap",
+      "start": 99.225006,
+      "end": 99.505005
+    },
+    {
+      "word": "baja",
+      "start": 99.505005,
+      "end": 99.705
+    },
+    {
+      "word": "ringan,",
+      "start": 99.705,
+      "end": 100.58501
+    },
+    {
+      "word": "memangkas",
+      "start": 100.58501,
+      "end": 100.885
+    },
+    {
+      "word": "masa",
+      "start": 100.885,
+      "end": 101.165
+    },
+    {
+      "word": "puncak,",
+      "start": 101.165,
+      "end": 102.065
+    },
+    {
+      "word": "sekaligus",
+      "start": 102.065,
+      "end": 102.465004
+    },
+    {
+      "word": "tetap",
+      "start": 102.465004,
+      "end": 102.865005
+    },
+    {
+      "word": "terikat",
+      "start": 102.865005,
+      "end": 103.205
+    },
+    {
+      "word": "kuat",
+      "start": 103.205,
+      "end": 103.58501
+    },
+    {
+      "word": "kering",
+      "start": 103.58501,
+      "end": 103.845
+    },
+    {
+      "word": "balk",
+      "start": 103.845,
+      "end": 104.045006
+    },
+    {
+      "word": "Sekarang",
+      "start": 104.905,
+      "end": 105.365005
+    },
+    {
+      "word": "kita",
+      "start": 105.365005,
+      "end": 105.725006
+    },
+    {
+      "word": "uji",
+      "start": 105.725006,
+      "end": 105.985
+    },
+    {
+      "word": "keduanya",
+      "start": 105.985,
+      "end": 106.365005
+    },
+    {
+      "word": "di",
+      "start": 106.365005,
+      "end": 106.545006
+    },
+    {
+      "word": "meja",
+      "start": 106.545006,
+      "end": 106.745
+    },
+    {
+      "word": "getar",
+      "start": 106.745,
+      "end": 107.065
+    },
+    {
+      "word": "dengan",
+      "start": 107.065,
+      "end": 107.385
+    },
+    {
+      "word": "gelombang",
+      "start": 107.385,
+      "end": 107.865005
+    },
+    {
+      "word": "gempa",
+      "start": 107.865005,
+      "end": 108.125
+    },
+    {
+      "word": "identik",
+      "start": 108.125,
+      "end": 108.605
+    },
+    {
+      "word": "Di",
+      "start": 109.505005,
+      "end": 109.785
+    },
+    {
+      "word": "atas,",
+      "start": 109.785,
+      "end": 110.545
+    },
+    {
+      "word": "rumah",
+      "start": 110.545,
+      "end": 110.685
+    },
+    {
+      "word": "biasa",
+      "start": 110.685,
+      "end": 111.065
+    },
+    {
+      "word": "retak",
+      "start": 111.065,
+      "end": 111.365005
+    },
+    {
+      "word": "silang,",
+      "start": 111.365005,
+      "end": 112.105
+    },
+    {
+      "word": "sudutnya",
+      "start": 112.105,
+      "end": 112.505005
+    },
+    {
+      "word": "terlepas,",
+      "start": 112.505005,
+      "end": 113.565
+    },
+    {
+      "word": "lalu",
+      "start": 113.565,
+      "end": 113.705
+    },
+    {
+      "word": "atap",
+      "start": 113.705,
+      "end": 113.985
+    },
+    {
+      "word": "beratnya",
+      "start": 113.985,
+      "end": 114.365005
+    },
+    {
+      "word": "amruk",
+      "start": 114.365005,
+      "end": 114.625
+    },
+    {
+      "word": "Di",
+      "start": 115.705,
+      "end": 115.905
+    },
+    {
+      "word": "bawah,",
+      "start": 115.905,
+      "end": 116.765
+    },
+    {
+      "word": "rumah",
+      "start": 116.765,
+      "end": 116.985
+    },
+    {
+      "word": "tahan",
+      "start": 116.985,
+      "end": 117.265
+    },
+    {
+      "word": "gempa",
+      "start": 117.265,
+      "end": 117.545
+    },
+    {
+      "word": "bergoyang",
+      "start": 117.545,
+      "end": 118.025
+    },
+    {
+      "word": "serempak",
+      "start": 118.025,
+      "end": 118.485
+    },
+    {
+      "word": "sebagai",
+      "start": 118.485,
+      "end": 119.025
+    },
+    {
+      "word": "satu",
+      "start": 119.025,
+      "end": 119.405
+    },
+    {
+      "word": "kotak",
+      "start": 119.405,
+      "end": 119.66501
+    },
+    {
+      "word": "utuh",
+      "start": 119.66501,
+      "end": 119.94501
+    },
+    {
+      "word": "Rahasianya",
+      "start": 120.745,
+      "end": 121.325005
+    },
+    {
+      "word": "adalah",
+      "start": 121.325005,
+      "end": 121.645004
+    },
+    {
+      "word": "daktilitas,",
+      "start": 121.645004,
+      "end": 122.905
+    },
+    {
+      "word": "kemampuan",
+      "start": 122.905,
+      "end": 123.30501
+    },
+    {
+      "word": "struktur",
+      "start": 123.30501,
+      "end": 123.765
+    },
+    {
+      "word": "melentur",
+      "start": 123.765,
+      "end": 124.30501
+    },
+    {
+      "word": "tanpa",
+      "start": 124.30501,
+      "end": 124.725006
+    },
+    {
+      "word": "patah",
+      "start": 124.725006,
+      "end": 125.065
+    },
+    {
+      "word": "mendadak",
+      "start": 125.065,
+      "end": 125.485
+    },
+    {
+      "word": "Saat",
+      "start": 126.265,
+      "end": 126.545
+    },
+    {
+      "word": "rangka",
+      "start": 126.545,
+      "end": 126.845
+    },
+    {
+      "word": "miring,",
+      "start": 126.845,
+      "end": 127.705
+    },
+    {
+      "word": "besi",
+      "start": 127.705,
+      "end": 127.885
+    },
+    {
+      "word": "ulir",
+      "start": 127.885,
+      "end": 128.16501
+    },
+    {
+      "word": "menahan",
+      "start": 128.16501,
+      "end": 128.465
+    },
+    {
+      "word": "gaya",
+      "start": 128.465,
+      "end": 128.66501
+    },
+    {
+      "word": "tarik",
+      "start": 128.66501,
+      "end": 128.925
+    },
+    {
+      "word": "Sementara",
+      "start": 129.32501,
+      "end": 129.765
+    },
+    {
+      "word": "beton",
+      "start": 129.765,
+      "end": 130.145
+    },
+    {
+      "word": "yang",
+      "start": 130.145,
+      "end": 130.32501
+    },
+    {
+      "word": "terkurung",
+      "start": 130.32501,
+      "end": 130.785
+    },
+    {
+      "word": "sengkang",
+      "start": 130.785,
+      "end": 131.245
+    },
+    {
+      "word": "rapat",
+      "start": 131.245,
+      "end": 131.645
+    },
+    {
+      "word": "135",
+      "start": 131.645,
+      "end": 132.485
+    },
+    {
+      "word": "derajat",
+      "start": 132.485,
+      "end": 133.045
+    },
+    {
+      "word": "menahan",
+      "start": 133.045,
+      "end": 133.525
+    },
+    {
+      "word": "tekan",
+      "start": 133.525,
+      "end": 133.785
+    },
+    {
+      "word": "Energi",
+      "start": 133.80501,
+      "end": 134.925
+    },
+    {
+      "word": "gempa",
+      "start": 134.925,
+      "end": 135.185
+    },
+    {
+      "word": "diserap",
+      "start": 135.185,
+      "end": 135.565
+    },
+    {
+      "word": "lewat",
+      "start": 135.565,
+      "end": 135.865
+    },
+    {
+      "word": "kelenturan",
+      "start": 135.865,
+      "end": 136.345
+    },
+    {
+      "word": "terkendali",
+      "start": 136.345,
+      "end": 136.80501
+    },
+    {
+      "word": "Untuk",
+      "start": 137.645,
+      "end": 137.925
+    },
+    {
+      "word": "perlindungan",
+      "start": 137.925,
+      "end": 138.505
+    },
+    {
+      "word": "tingkat",
+      "start": 138.505,
+      "end": 138.745
+    },
+    {
+      "word": "lanjut,",
+      "start": 138.745,
+      "end": 139.585
+    },
+    {
+      "word": "bangunan",
+      "start": 139.585,
+      "end": 139.88501
+    },
+    {
+      "word": "modern",
+      "start": 139.88501,
+      "end": 140.185
+    },
+    {
+      "word": "memakai",
+      "start": 140.185,
+      "end": 140.705
+    },
+    {
+      "word": "base",
+      "start": 140.705,
+      "end": 140.965
+    },
+    {
+      "word": "isolator",
+      "start": 140.965,
+      "end": 141.525
+    },
+    {
+      "word": "di",
+      "start": 141.525,
+      "end": 141.705
+    },
+    {
+      "word": "bawah",
+      "start": 141.705,
+      "end": 141.845
+    },
+    {
+      "word": "fondasi",
+      "start": 141.845,
+      "end": 142.265
+    },
+    {
+      "word": "Bantalan",
+      "start": 143.285,
+      "end": 143.745
+    },
+    {
+      "word": "berlapis",
+      "start": 143.745,
+      "end": 144.16501
+    },
+    {
+      "word": "karet",
+      "start": 144.16501,
+      "end": 144.38501
+    },
+    {
+      "word": "vulkanisir,",
+      "start": 144.38501,
+      "end": 145.365
+    },
+    {
+      "word": "plat",
+      "start": 145.365,
+      "end": 145.54501
+    },
+    {
+      "word": "baja,",
+      "start": 145.54501,
+      "end": 146.10501
+    },
+    {
+      "word": "dan",
+      "start": 146.10501,
+      "end": 146.265
+    },
+    {
+      "word": "inti",
+      "start": 146.265,
+      "end": 146.66501
+    },
+    {
+      "word": "timbal",
+      "start": 146.66501,
+      "end": 146.965
+    },
+    {
+      "word": "ini",
+      "start": 146.965,
+      "end": 147.285
+    },
+    {
+      "word": "melentur",
+      "start": 147.285,
+      "end": 148.085
+    },
+    {
+      "word": "menggeser",
+      "start": 148.085,
+      "end": 148.705
+    },
+    {
+      "word": "beban",
+      "start": 148.705,
+      "end": 149.025
+    },
+    {
+      "word": "horizontal",
+      "start": 149.025,
+      "end": 149.465
+    },
+    {
+      "word": "Tanah",
+      "start": 150.345,
+      "end": 150.60501
+    },
+    {
+      "word": "di",
+      "start": 150.60501,
+      "end": 150.765
+    },
+    {
+      "word": "bawah",
+      "start": 150.765,
+      "end": 150.905
+    },
+    {
+      "word": "berguncang",
+      "start": 150.905,
+      "end": 151.305
+    },
+    {
+      "word": "liar,",
+      "start": 151.305,
+      "end": 152.145
+    },
+    {
+      "word": "tapi",
+      "start": 152.145,
+      "end": 152.285
+    },
+    {
+      "word": "lantai",
+      "start": 152.285,
+      "end": 152.725
+    },
+    {
+      "word": "dan",
+      "start": 152.725,
+      "end": 152.905
+    },
+    {
+      "word": "air",
+      "start": 152.905,
+      "end": 153.145
+    },
+    {
+      "word": "di",
+      "start": 153.145,
+      "end": 153.38501
+    },
+    {
+      "word": "atasnya",
+      "start": 153.38501,
+      "end": 153.845
+    },
+    {
+      "word": "nyaris",
+      "start": 153.845,
+      "end": 154.265
+    },
+    {
+      "word": "tenang",
+      "start": 154.265,
+      "end": 154.585
+    },
+    {
+      "word": "Rumah",
+      "start": 155.10501,
+      "end": 155.585
+    },
+    {
+      "word": "tahan",
+      "start": 155.585,
+      "end": 155.88501
+    },
+    {
+      "word": "gempa",
+      "start": 155.88501,
+      "end": 156.265
+    },
+    {
+      "word": "tidak",
+      "start": 156.265,
+      "end": 156.585
+    },
+    {
+      "word": "melawan",
+      "start": 156.585,
+      "end": 157.005
+    },
+    {
+      "word": "kekuatan",
+      "start": 157.005,
+      "end": 157.465
+    },
+    {
+      "word": "bumi",
+      "start": 157.465,
+      "end": 157.805
+    },
+    {
+      "word": "dengan",
+      "start": 157.805,
+      "end": 158.10501
+    },
+    {
+      "word": "kekakuan",
+      "start": 158.10501,
+      "end": 158.645
+    },
+    {
+      "word": "Ia",
+      "start": 159.505,
+      "end": 159.805
+    },
+    {
+      "word": "mengikat",
+      "start": 159.805,
+      "end": 160.16501
+    },
+    {
+      "word": "seluruh",
+      "start": 160.16501,
+      "end": 160.785
+    },
+    {
+      "word": "bagiannya",
+      "start": 160.785,
+      "end": 161.365
+    },
+    {
+      "word": "jadi",
+      "start": 161.365,
+      "end": 161.60501
+    },
+    {
+      "word": "satu",
+      "start": 161.60501,
+      "end": 162.10501
+    },
+    {
+      "word": "kesatuan,",
+      "start": 162.10501,
+      "end": 163.265
+    },
+    {
+      "word": "lalu",
+      "start": 163.265,
+      "end": 163.425
+    },
+    {
+      "word": "lentur",
+      "start": 163.425,
+      "end": 163.805
+    },
+    {
+      "word": "menari",
+      "start": 163.805,
+      "end": 164.245
+    },
+    {
+      "word": "mengikuti",
+      "start": 164.245,
+      "end": 164.945
+    },
+    {
+      "word": "gitaran.",
+      "start": 164.945,
+      "end": 165.445
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 8.72,
+      "text": " Dua rumah berdiri di tanah yang sama. Begitu gempa besar mengguncang, yang satu rata dalam hitungan detik, sementara satunya tetap utuh.",
+      "tokens": [
+        50365,
+        413,
+        4398,
+        44988,
+        5948,
+        67,
+        12988,
+        1026,
+        7603,
+        545,
+        5581,
+        17768,
+        13,
+        879,
+        70,
+        6380,
+        7173,
+        4306,
+        48327,
+        15330,
+        7414,
+        66,
+        656,
+        11,
+        5581,
+        27679,
+        367,
+        3274,
+        23063,
+        2045,
+        1063,
+        282,
+        1141,
+        1035,
+        11,
+        369,
+        518,
+        2419,
+        3227,
+        27521,
+        23319,
+        569,
+        2839,
+        3232,
+        13,
+        50801
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.06374404,
+      "compression_ratio": 1.6408163,
+      "no_speech_prob": 0.0046081543
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 9.54,
+      "end": 10.4,
+      "text": " Kenapa bisa beda?",
+      "tokens": [
+        50842,
+        8273,
+        7961,
+        14386,
+        2901,
+        64,
+        30,
+        50885
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.06374404,
+      "compression_ratio": 1.6408163,
+      "no_speech_prob": 0.0046081543
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 11.32,
+      "end": 21.24,
+      "text": " Gempa merobohkan rumah lewat inersia. Saat gelombang P menghentak dari bawah, lalu gelombang S menggeser tanah ke samping, atap berat tertinggal di atas.",
+      "tokens": [
+        50931,
+        22894,
+        4306,
+        3551,
+        996,
+        1445,
+        5225,
+        44988,
+        476,
+        44824,
+        294,
+        433,
+        654,
+        13,
+        6299,
+        267,
+        4087,
+        3548,
+        656,
+        430,
+        15330,
+        71,
+        317,
+        514,
+        15597,
+        40463,
+        545,
+        11,
+        287,
+        4929,
+        4087,
+        3548,
+        656,
+        318,
+        15330,
+        2880,
+        260,
+        7603,
+        545,
+        803,
+        34098,
+        278,
+        11,
+        412,
+        569,
+        5948,
+        267,
+        1796,
+        783,
+        9800,
+        1026,
+        412,
+        296,
+        13,
+        51427
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.06374404,
+      "compression_ratio": 1.6408163,
+      "no_speech_prob": 0.0046081543
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 22.039999,
+      "end": 26.779999,
+      "text": " Dinding batam membelah membentuk retak silang, sudutnya terlepas, lalu atap ambruk ke dalam.",
+      "tokens": [
+        51467,
+        413,
+        9245,
+        7362,
+        335,
+        1334,
+        5390,
+        545,
+        27942,
+        317,
+        2034,
+        1533,
+        514,
+        3425,
+        656,
+        11,
+        3707,
+        325,
+        7457,
+        1796,
+        306,
+        20990,
+        11,
+        287,
+        4929,
+        412,
+        569,
+        3913,
+        25126,
+        803,
+        23063,
+        13,
+        51704
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.06374404,
+      "compression_ratio": 1.6408163,
+      "no_speech_prob": 0.0046081543
+    },
+    {
+      "id": 4,
+      "seek": 2678,
+      "start": 26.779999,
+      "end": 30.619999,
+      "text": " Membangun rumah tahan gempa dimulai dari dasar",
+      "tokens": [
+        50365,
+        8731,
+        20106,
+        409,
+        44988,
+        256,
+        21436,
+        7173,
+        4306,
+        5013,
+        425,
+        1301,
+        15597,
+        1482,
+        289,
+        50557
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 5,
+      "seek": 2678,
+      "start": 30.619999,
+      "end": 34.52,
+      "text": " Pondasi ditanam mencapai tanah keras, di atas pasir dan kerikil",
+      "tokens": [
+        50557,
+        430,
+        684,
+        8483,
+        6176,
+        282,
+        335,
+        1706,
+        9485,
+        1301,
+        7603,
+        545,
+        350,
+        6985,
+        11,
+        1026,
+        412,
+        296,
+        1736,
+        347,
+        3277,
+        19377,
+        1035,
+        388,
+        50752
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 6,
+      "seek": 2678,
+      "start": 34.52,
+      "end": 38.92,
+      "text": " Lalu semua titiknya diikat balok beton bertulang bernama sloof",
+      "tokens": [
+        50752,
+        441,
+        4929,
+        28195,
+        3459,
+        1035,
+        7457,
+        1026,
+        36300,
+        3119,
+        453,
+        778,
+        266,
+        50098,
+        425,
+        656,
+        272,
+        1248,
+        2404,
+        262,
+        752,
+        2670,
+        50972
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 7,
+      "seek": 2678,
+      "start": 38.92,
+      "end": 41.42,
+      "text": " Agar seluruh pondasi bergerak serempak",
+      "tokens": [
+        50972,
+        2725,
+        289,
+        5851,
+        374,
+        3232,
+        17384,
+        8483,
+        5948,
+        1321,
+        514,
+        262,
+        323,
+        2455,
+        514,
+        51097
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 8,
+      "seek": 2678,
+      "start": 41.42,
+      "end": 45.519997,
+      "text": " Dari sloof, bangkit rangka kolom dengan besi ulir bergerigi",
+      "tokens": [
+        51097,
+        413,
+        3504,
+        262,
+        752,
+        2670,
+        11,
+        8550,
+        22681,
+        32434,
+        2330,
+        17818,
+        298,
+        13877,
+        4097,
+        72,
+        20352,
+        347,
+        5948,
+        1321,
+        19789,
+        51302
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 9,
+      "seek": 2678,
+      "start": 45.519997,
+      "end": 47.879997,
+      "text": " Agar mencengkeram beton tanpa selip",
+      "tokens": [
+        51302,
+        2725,
+        289,
+        1706,
+        66,
+        1501,
+        5767,
+        335,
+        778,
+        266,
+        7603,
+        4306,
+        5851,
+        647,
+        51420
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 10,
+      "seek": 2678,
+      "start": 47.879997,
+      "end": 50.28,
+      "text": " Perhatikan cincin besinya atau sengkang",
+      "tokens": [
+        51420,
+        3026,
+        15178,
+        16048,
+        269,
+        4647,
+        259,
+        4097,
+        28507,
+        22823,
+        262,
+        1501,
+        74,
+        656,
+        51540
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 11,
+      "seek": 2678,
+      "start": 50.28,
+      "end": 54.66,
+      "text": " Di ujung bawah dan atas kolom, jaraknya dibuat jauh lebih rapat",
+      "tokens": [
+        51540,
+        8789,
+        344,
+        29773,
+        40463,
+        545,
+        3277,
+        412,
+        296,
+        17818,
+        298,
+        11,
+        15181,
+        514,
+        7457,
+        23064,
+        84,
+        267,
+        361,
+        1459,
+        71,
+        20451,
+        5099,
+        267,
+        51759
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.073441446,
+      "compression_ratio": 1.652,
+      "no_speech_prob": 0.024215698
+    },
+    {
+      "id": 12,
+      "seek": 5466,
+      "start": 54.66,
+      "end": 57.24,
+      "text": " karena gaya lentur gempa paling besar di sana.",
+      "tokens": [
+        50365,
+        27173,
+        290,
+        4427,
+        23556,
+        374,
+        7173,
+        4306,
+        49626,
+        48327,
+        1026,
+        15490,
+        13,
+        50494
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09308949,
+      "compression_ratio": 1.6423358,
+      "no_speech_prob": 0.0018968582
+    },
+    {
+      "id": 13,
+      "seek": 5466,
+      "start": 58.04,
+      "end": 60.9,
+      "text": " Daktil kecil di sambungan kolom ini sering menentukan keselamatan.",
+      "tokens": [
+        50534,
+        413,
+        5886,
+        388,
+        803,
+        3208,
+        1026,
+        47822,
+        1063,
+        282,
+        17818,
+        298,
+        7408,
+        816,
+        278,
+        1706,
+        317,
+        22324,
+        16050,
+        338,
+        335,
+        25649,
+        13,
+        50677
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09308949,
+      "compression_ratio": 1.6423358,
+      "no_speech_prob": 0.0018968582
+    },
+    {
+      "id": 14,
+      "seek": 5466,
+      "start": 61.72,
+      "end": 67,
+      "text": " Jika ujung sengkang cuma ditekuk 90 derajat, tekanan beton saat gempa bisa memaksanya terbuka.",
+      "tokens": [
+        50718,
+        508,
+        5439,
+        344,
+        29773,
+        262,
+        1501,
+        74,
+        656,
+        44630,
+        274,
+        642,
+        74,
+        2034,
+        4289,
+        1163,
+        1805,
+        267,
+        11,
+        535,
+        5225,
+        282,
+        778,
+        266,
+        23369,
+        7173,
+        4306,
+        14386,
+        1334,
+        5461,
+        8791,
+        1796,
+        65,
+        13599,
+        13,
+        50982
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09308949,
+      "compression_ratio": 1.6423358,
+      "no_speech_prob": 0.0018968582
+    },
+    {
+      "id": 15,
+      "seek": 5466,
+      "start": 67.78,
+      "end": 71.9,
+      "text": " Maka ujungnya wajib ditekuk 135 derajat masuk ke inti beton.",
+      "tokens": [
+        51021,
+        376,
+        7849,
+        344,
+        29773,
+        7457,
+        261,
+        1805,
+        897,
+        274,
+        642,
+        74,
+        2034,
+        42652,
+        1163,
+        1805,
+        267,
+        42364,
+        803,
+        560,
+        72,
+        778,
+        266,
+        13,
+        51227
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09308949,
+      "compression_ratio": 1.6423358,
+      "no_speech_prob": 0.0018968582
+    },
+    {
+      "id": 16,
+      "seek": 5466,
+      "start": 72.5,
+      "end": 74.6,
+      "text": " Lalu puncak kolom dikunci balok ring balk.",
+      "tokens": [
+        51257,
+        441,
+        4929,
+        4468,
+        27481,
+        17818,
+        298,
+        1026,
+        74,
+        11228,
+        3119,
+        453,
+        4875,
+        272,
+        667,
+        13,
+        51362
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09308949,
+      "compression_ratio": 1.6423358,
+      "no_speech_prob": 0.0018968582
+    },
+    {
+      "id": 17,
+      "seek": 5466,
+      "start": 75.26,
+      "end": 77.64,
+      "text": " Dinding bata tidak boleh sekedar menempel.",
+      "tokens": [
+        51395,
+        413,
+        9245,
+        272,
+        3274,
+        18943,
+        25835,
+        17215,
+        34385,
+        1706,
+        15970,
+        338,
+        13,
+        51514
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.09308949,
+      "compression_ratio": 1.6423358,
+      "no_speech_prob": 0.0018968582
+    },
+    {
+      "id": 18,
+      "seek": 77,
+      "start": 78.54,
+      "end": 90.165,
+      "text": " Setiap 6 lapis besi angkur ditanam mengikat bata ke kolom supaya tembok tidak roboh keluar Denah pun dibuat simetris karena bentuk huruf L mudah terpuntir di surut dalamnya",
+      "tokens": [
+        51559,
+        8928,
+        72,
+        569,
+        1386,
+        13214,
+        271,
+        11,
+        4097,
+        72,
+        2562,
+        33503,
+        6176,
+        282,
+        335,
+        15330,
+        36300,
+        272,
+        3274,
+        803,
+        17818,
+        298,
+        11,
+        51768,
+        51768,
+        9331,
+        21666,
+        18943,
+        3870,
+        1445,
+        43365,
+        50685,
+        50685,
+        6458,
+        545,
+        4468,
+        23064,
+        84,
+        267,
+        1034,
+        302,
+        5714,
+        11,
+        27173,
+        14075,
+        2034,
+        2756,
+        2947,
+        441,
+        8933,
+        545,
+        1796,
+        79,
+        2760,
+        347,
+        1026,
+        1022,
+        325,
+        23063,
+        7457,
+        50977
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.094879664,
+      "compression_ratio": 1.6024591,
+      "no_speech_prob": 0.0051002502
+    },
+    {
+      "id": 19,
+      "seek": 77,
+      "start": 90.165,
+      "end": 96.605,
+      "text": " Di bagian atas berlaku hukum fisika sederhana, makin berat atap, makin keras gaya guncangannya",
+      "tokens": [
+        50977,
+        8789,
+        3411,
+        952,
+        412,
+        296,
+        5948,
+        75,
+        15803,
+        276,
+        2034,
+        449,
+        36609,
+        5439,
+        9643,
+        260,
+        39907,
+        11,
+        963,
+        259,
+        5948,
+        267,
+        412,
+        569,
+        11,
+        963,
+        259,
+        350,
+        6985,
+        290,
+        4427,
+        3874,
+        66,
+        656,
+        24225,
+        51299
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.094879664,
+      "compression_ratio": 1.6024591,
+      "no_speech_prob": 0.0051002502
+    },
+    {
+      "id": 20,
+      "seek": 77,
+      "start": 96.605,
+      "end": 104.08501,
+      "text": " Mengganti genteng berat dengan rangka atap baja ringan, memangkas masa puncak, sekaligus tetap terikat kuat kering balk",
+      "tokens": [
+        51299,
+        29090,
+        70,
+        11520,
+        16108,
+        1501,
+        5948,
+        267,
+        13877,
+        32434,
+        2330,
+        412,
+        569,
+        49427,
+        4875,
+        282,
+        11,
+        39290,
+        32876,
+        29216,
+        4468,
+        27481,
+        11,
+        17215,
+        304,
+        328,
+        301,
+        23319,
+        569,
+        1796,
+        36300,
+        17807,
+        267,
+        350,
+        1794,
+        272,
+        667,
+        51673
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.094879664,
+      "compression_ratio": 1.6024591,
+      "no_speech_prob": 0.0051002502
+    },
+    {
+      "id": 21,
+      "seek": 2693,
+      "start": 104.08501,
+      "end": 108.645004,
+      "text": " Sekarang kita uji keduanya di meja getar dengan gelombang gempa identik",
+      "tokens": [
+        50365,
+        24285,
+        289,
+        656,
+        8965,
+        344,
+        4013,
+        350,
+        22938,
+        8791,
+        1026,
+        385,
+        2938,
+        483,
+        289,
+        13877,
+        4087,
+        3548,
+        656,
+        7173,
+        4306,
+        2473,
+        1035,
+        50593
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07609526,
+      "compression_ratio": 1.6746032,
+      "no_speech_prob": 0.0009937286
+    },
+    {
+      "id": 22,
+      "seek": 2693,
+      "start": 108.645004,
+      "end": 114.665,
+      "text": " Di atas, rumah biasa retak silang, sudutnya terlepas, lalu atap beratnya amruk",
+      "tokens": [
+        50593,
+        8789,
+        412,
+        296,
+        11,
+        44988,
+        3228,
+        9994,
+        1533,
+        514,
+        3425,
+        656,
+        11,
+        3707,
+        325,
+        7457,
+        1796,
+        306,
+        20990,
+        11,
+        287,
+        4929,
+        412,
+        569,
+        5948,
+        267,
+        7457,
+        669,
+        25126,
+        50894
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07609526,
+      "compression_ratio": 1.6746032,
+      "no_speech_prob": 0.0009937286
+    },
+    {
+      "id": 23,
+      "seek": 2693,
+      "start": 114.665,
+      "end": 119.985,
+      "text": " Di bawah, rumah tahan gempa bergoyang serempak sebagai satu kotak utuh",
+      "tokens": [
+        50894,
+        8789,
+        40463,
+        545,
+        11,
+        44988,
+        256,
+        21436,
+        7173,
+        4306,
+        5948,
+        70,
+        939,
+        656,
+        262,
+        323,
+        2455,
+        514,
+        48246,
+        27679,
+        43029,
+        514,
+        2839,
+        3232,
+        51160
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07609526,
+      "compression_ratio": 1.6746032,
+      "no_speech_prob": 0.0009937286
+    },
+    {
+      "id": 24,
+      "seek": 2693,
+      "start": 119.985,
+      "end": 125.485,
+      "text": " Rahasianya adalah daktilitas, kemampuan struktur melentur tanpa patah mendadak",
+      "tokens": [
+        51160,
+        17844,
+        296,
+        952,
+        3016,
+        23555,
+        274,
+        5886,
+        388,
+        14182,
+        11,
+        803,
+        76,
+        1215,
+        6139,
+        342,
+        31543,
+        4795,
+        317,
+        374,
+        7603,
+        4306,
+        1947,
+        545,
+        31161,
+        345,
+        514,
+        51435
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07609526,
+      "compression_ratio": 1.6746032,
+      "no_speech_prob": 0.0009937286
+    },
+    {
+      "id": 25,
+      "seek": 2693,
+      "start": 125.80501,
+      "end": 128.965,
+      "text": " Saat rangka miring, besi ulir menahan gaya tarik",
+      "tokens": [
+        51451,
+        6299,
+        267,
+        32434,
+        2330,
+        3149,
+        278,
+        11,
+        4097,
+        72,
+        20352,
+        347,
+        1706,
+        21436,
+        290,
+        4427,
+        3112,
+        1035,
+        51609
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07609526,
+      "compression_ratio": 1.6746032,
+      "no_speech_prob": 0.0009937286
+    },
+    {
+      "id": 26,
+      "seek": 2693,
+      "start": 128.965,
+      "end": 133.80501,
+      "text": " Sementara beton yang terkurung sengkang rapat 135 derajat menahan tekan",
+      "tokens": [
+        51609,
+        318,
+        1712,
+        2419,
+        778,
+        266,
+        5581,
+        1796,
+        33503,
+        1063,
+        262,
+        1501,
+        74,
+        656,
+        5099,
+        267,
+        42652,
+        1163,
+        1805,
+        267,
+        1706,
+        21436,
+        535,
+        5225,
+        51851
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07609526,
+      "compression_ratio": 1.6746032,
+      "no_speech_prob": 0.0009937286
+    },
+    {
+      "id": 27,
+      "seek": 5665,
+      "start": 133.80501,
+      "end": 136.825,
+      "text": " Energi gempa diserap lewat kelenturan terkendali",
+      "tokens": [
+        50365,
+        11132,
+        7834,
+        7173,
+        4306,
+        717,
+        6289,
+        476,
+        44824,
+        31332,
+        317,
+        12125,
+        1796,
+        74,
+        521,
+        5103,
+        50516
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08472931,
+      "compression_ratio": 1.5875,
+      "no_speech_prob": 0.004070282
+    },
+    {
+      "id": 28,
+      "seek": 5665,
+      "start": 136.825,
+      "end": 142.265,
+      "text": " Untuk perlindungan tingkat lanjut, bangunan modern memakai base isolator di bawah fondasi",
+      "tokens": [
+        50516,
+        8256,
+        2034,
+        680,
+        75,
+        41442,
+        282,
+        17922,
+        20876,
+        9326,
+        44090,
+        11,
+        8550,
+        409,
+        282,
+        4363,
+        1334,
+        514,
+        1301,
+        3096,
+        7381,
+        1639,
+        1026,
+        40463,
+        545,
+        9557,
+        8483,
+        50788
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08472931,
+      "compression_ratio": 1.5875,
+      "no_speech_prob": 0.004070282
+    },
+    {
+      "id": 29,
+      "seek": 5665,
+      "start": 142.265,
+      "end": 149.505,
+      "text": " Bantalan berlapis karet vulkanisir, plat baja, dan inti timbal ini melentur menggeser beban horizontal",
+      "tokens": [
+        50788,
+        363,
+        394,
+        14163,
+        5948,
+        75,
+        569,
+        271,
+        350,
+        11298,
+        7452,
+        5225,
+        271,
+        347,
+        11,
+        3403,
+        49427,
+        11,
+        3277,
+        560,
+        72,
+        524,
+        2645,
+        7408,
+        4795,
+        317,
+        374,
+        15330,
+        2880,
+        260,
+        312,
+        5144,
+        12750,
+        51150
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08472931,
+      "compression_ratio": 1.5875,
+      "no_speech_prob": 0.004070282
+    },
+    {
+      "id": 30,
+      "seek": 5665,
+      "start": 149.505,
+      "end": 154.60501,
+      "text": " Tanah di bawah berguncang liar, tapi lantai dan air di atasnya nyaris tenang",
+      "tokens": [
+        51150,
+        17046,
+        545,
+        1026,
+        40463,
+        545,
+        5948,
+        7414,
+        66,
+        656,
+        27323,
+        11,
+        23901,
+        287,
+        394,
+        1301,
+        3277,
+        1988,
+        1026,
+        412,
+        296,
+        7457,
+        18052,
+        27489,
+        2064,
+        656,
+        51405
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08472931,
+      "compression_ratio": 1.5875,
+      "no_speech_prob": 0.004070282
+    },
+    {
+      "id": 31,
+      "seek": 5665,
+      "start": 154.60501,
+      "end": 158.725,
+      "text": " Rumah tahan gempa tidak melawan kekuatan bumi dengan kekakuan",
+      "tokens": [
+        51405,
+        31963,
+        545,
+        256,
+        21436,
+        7173,
+        4306,
+        18943,
+        4795,
+        41814,
+        803,
+        5279,
+        25649,
+        13309,
+        72,
+        13877,
+        803,
+        74,
+        514,
+        6139,
+        51611
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08472931,
+      "compression_ratio": 1.5875,
+      "no_speech_prob": 0.004070282
+    },
+    {
+      "id": 32,
+      "seek": 8157,
+      "start": 158.725,
+      "end": 165.465,
+      "text": " Ia mengikat seluruh bagiannya jadi satu kesatuan, lalu lentur menari mengikuti gitaran.",
+      "tokens": [
+        50365,
+        286,
+        64,
+        15330,
+        36300,
+        5851,
+        374,
+        3232,
+        3411,
+        952,
+        7457,
+        19399,
+        27679,
+        16050,
+        267,
+        6139,
+        11,
+        287,
+        4929,
+        23556,
+        374,
+        1706,
+        3504,
+        15330,
+        1035,
+        29161,
+        290,
+        3981,
+        282,
+        13,
+        50702
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.06057264,
+      "compression_ratio": 1.1282052,
+      "no_speech_prob": 0.0031719208
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "size": "720x1280",
+  "quality": 90,
+  "scenes": [
+    {
+      "sheet": "out/qa/scenes-1.jpg",
+      "cols": 3,
+      "scale": 0.5,
+      "frames": [1.6, 6.2, 16.0, 23.0, 26.4, 33.8, 39.2, 46.0, 54.8]
+    },
+    {
+      "sheet": "out/qa/scenes-2.jpg",
+      "cols": 3,
+      "scale": 0.5,
+      "frames": [64.5, 70.0, 74.2, 81.2, 88.0, 94.5, 101.8, 107.5, 113.2]
+    },
+    {
+      "sheet": "out/qa/scenes-3.jpg",
+      "cols": 3,
+      "scale": 0.5,
+      "frames": [117.5, 123.5, 128.5, 133.5, 141.0, 146.8, 152.2, 160.5, 167.2]
+    }
+  ],
+  "motion": [
+    {
+      "sheet": "out/qa/motion-duel.jpg",
+      "cols": 3,
+      "scale": 0.5,
+      "frames": [112.0, 112.2, 112.4, 112.6, 112.8, 113.0]
+    },
+    {
+      "sheet": "out/qa/motion-isolator.jpg",
+      "cols": 3,
+      "scale": 0.5,
+      "frames": [150.6, 150.8, 151.0, 151.2, 151.4, 151.6]
+    }
+  ]
+}

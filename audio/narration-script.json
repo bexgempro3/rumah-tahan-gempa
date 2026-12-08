@@ -1,0 +1,62 @@
+{
+  "voice": "Charon",
+  "lang": "id",
+  "defaultStyle": "engaging clear documentary explainer",
+  "scenes": [
+    {
+      "id": "S1",
+      "style": "crisp intriguing hook",
+      "text": "Dua rumah berdiri di tanah yang sama. Begitu gempa besar mengguncang, yang satu rata dalam hitungan detik, sementara satunya tetap utuh. Kenapa bisa beda?"
+    },
+    {
+      "id": "S2",
+      "style": "clear analytical documentary",
+      "text": "Gempa merobohkan rumah lewat inersia. Saat gelombang P menghentak dari bawah lalu gelombang S menggeser tanah ke samping, atap berat tertinggal di atas. Dinding bata membelah membentuk retak silang, sudutnya terlepas, lalu atap ambruk ke dalam."
+    },
+    {
+      "id": "S3",
+      "style": "steady practical explainer",
+      "text": "Membangun rumah tahan gempa dimulai dari dasar. Pondasi ditanam mencapai tanah keras di atas pasir dan kerikil, lalu semua titiknya diikat balok beton bertulang bernama sloof agar seluruh pondasi bergerak serempak."
+    },
+    {
+      "id": "S4",
+      "style": "steady practical explainer",
+      "text": "Dari sloof, bangkit rangka kolom dengan besi ulir bergerigi agar mencengkeram beton tanpa selip. Perhatikan cincin besinya atau sengkang. Di ujung bawah dan atas kolom, jaraknya dibuat jauh lebih rapat karena gaya lentur gempa paling besar di sana."
+    },
+    {
+      "id": "S5",
+      "style": "focused emphatic detail",
+      "text": "Detail kecil di sambungan kolom ini sering menentukan keselamatan. Jika ujung sengkang cuma ditekuk 90 derajat, tekanan beton saat gempa bisa memaksanya terbuka. Maka ujungnya wajib ditekuk 135 derajat masuk ke inti beton, lalu puncak kolom dikunci balok ring balk."
+    },
+    {
+      "id": "S6",
+      "style": "steady practical explainer",
+      "text": "Dinding bata tidak boleh sekadar menempel. Setiap enam lapis, besi angkur ditanam mengikat bata ke kolom supaya tembok tidak roboh keluar. Denah pun dibuat simetris, karena bentuk huruf L mudah terpuntir di sudut dalamnya."
+    },
+    {
+      "id": "S7",
+      "style": "crisp informative explainer",
+      "text": "Di bagian atas berlaku hukum fisika sederhana: makin berat atap, makin keras gaya guncangannya. Mengganti genteng berat dengan rangka atap baja ringan memangkas massa puncak sekaligus tetap terikat kuat ke ring balk."
+    },
+    {
+      "id": "S8",
+      "style": "tense live demonstration",
+      "text": "Sekarang kita uji keduanya di meja getar dengan gelombang gempa identik. <short pause> Di atas, rumah biasa retak silang, sudutnya terlepas, lalu atap beratnya ambruk. Di bawah, rumah tahan gempa bergoyang serempak sebagai satu kotak utuh."
+    },
+    {
+      "id": "S9",
+      "style": "clear insightful documentary",
+      "text": "Rahasianya adalah daktilitas, kemampuan struktur melentur tanpa patah mendadak. Saat rangka miring, besi ulir menahan gaya tarik, sementara beton yang terkurung sengkang rapat 135 derajat menahan tekan. Energi gempa diserap lewat kelenturan terkendali."
+    },
+    {
+      "id": "S10",
+      "style": "calm fascinated explainer",
+      "text": "Untuk perlindungan tingkat lanjut, bangunan modern memakai base isolator di bawah pondasi. Bantalan berlapis karet vulkanisir, pelat baja, dan inti timbal ini melentur menggeser beban horizontal. Tanah di bawah berguncang liar, tapi lantai dan air di atasnya nyaris tenang."
+    },
+    {
+      "id": "S11",
+      "style": "warm grounded conclusion",
+      "text": "<short pause> Rumah tahan gempa tidak melawan kekuatan bumi dengan kekakuan. Ia mengikat seluruh bagiannya jadi satu kesatuan, lalu lentur menari mengikuti getaran."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "size": "720x1280",
+  "quality": 90,
+  "lookdev": {
+    "out": "out/lookdev",
+    "frames": [1.8, 22.8, 69.5, 113.2, 147.0]
+  },
+  "assets": [
+    {
+      "asset": "houseSeismic",
+      "sheet": "out/lookdev/assets-houseSeismic.jpg",
+      "views": ["front", "three-quarter", "side", "detail"],
+      "cols": 2,
+      "scale": 0.65
+    },
+    {
+      "asset": "rebarJoint",
+      "sheet": "out/lookdev/assets-rebarJoint.jpg",
+      "views": ["front", "three-quarter", "side", "detail"],
+      "cols": 2,
+      "scale": 0.65
+    },
+    {
+      "asset": "baseIsolator",
+      "sheet": "out/lookdev/assets-baseIsolator.jpg",
+      "views": ["front", "three-quarter", "side", "detail"],
+      "cols": 2,
+      "scale": 0.65
+    },
+    {
+      "asset": "shakeTable",
+      "sheet": "out/lookdev/assets-shakeTable.jpg",
+      "views": ["front", "three-quarter", "side", "detail"],
+      "cols": 2,
+      "scale": 0.65
+    }
+  ]
+}
